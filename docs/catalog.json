@@ -1,1 +1,3853 @@
-{"counts":{"auto":0,"review":0,"total":0},"generatedAt":"2026-12-26T21:28:35Z","generated_at":"2026-12-26T21:28:35Z","lastRefreshAt":null,"schemaVersion":1,"stale":true,"videos":[]}
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T22:06:57Z",
+  "generated_at": "2026-12-26T22:06:57Z",
+  "lastRefreshAt": "2026-12-26T22:06:57Z",
+  "stale": false,
+  "counts": {
+    "total": 200,
+    "auto": 115,
+    "review": 85
+  },
+  "videos": [
+    {
+      "videoId": "iT0xqoYt_4w",
+      "title": "😱🥳🎉A cute little girl fed sugarcane to an elephant.",
+      "channelId": "UCXuD6Y-c40RdU2b-GGMoevA",
+      "channelTitle": "God 96",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 20,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/iT0xqoYt_4w/hqdefault.jpg",
+      "publishedAt": "2026-12-23T01:30:15Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "JBsKwjOKwV0",
+      "title": "Saute comme un lapin - la chanson des animaux 🇲🇫 #enfants #maternelle #jeux #fun #comptine",
+      "channelId": "UCKG_7KqdGT4YceIh-lCfNUA",
+      "channelTitle": "Kidi Fun",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 21,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/JBsKwjOKwV0/hqdefault.jpg",
+      "publishedAt": "2025-05-07T21:33:55Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "H9Hq3kRA778",
+      "title": "chiot trop mignon avec des autres animaux !",
+      "channelId": "UCa59n4cJqOP7l-XIT14bFRg",
+      "channelTitle": "ToutouTube",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 10,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/H9Hq3kRA778/hqdefault.jpg",
+      "publishedAt": "2023-05-14T15:03:04Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "N-jbcdvDFMI",
+      "title": "Animaux drôles et mignons #45 🐐😍 Chèvre adorable So cute",
+      "channelId": "UC-CHN4_Gebv8FtePrX_9C1g",
+      "channelTitle": "Anim'Oh",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 8,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/N-jbcdvDFMI/hqdefault.jpg",
+      "publishedAt": "2022-02-07T18:48:27Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "gav8nCemlRM",
+      "title": "Animaux drôles et mignons #63 🐥🦆🦙🐘 Bébé deviendra grand",
+      "channelId": "UC-CHN4_Gebv8FtePrX_9C1g",
+      "channelTitle": "Anim'Oh",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 11,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/gav8nCemlRM/hqdefault.jpg",
+      "publishedAt": "2022-02-18T19:27:00Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "7ZbhRHhRBOU",
+      "title": "Mommy & Baby Animals! 🐮🐷 | Learn English for KidsHashtag #Animal #LearnEnglish  #Learning",
+      "channelId": "UCzrc3ieM_4CqhMzvWZo7HyA",
+      "channelTitle": "Ms Fina - Baby Learning Videos",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 21,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/7ZbhRHhRBOU/hqdefault.jpg",
+      "publishedAt": "2026-12-24T01:43:42Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "MPNzrpXTvU8",
+      "title": "WE GOT A PUPPY!!! 🐶😍",
+      "channelId": "UCBF8RBoAXR_m0yWfjuO1lvQ",
+      "channelTitle": "Calen Chan",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 62,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/MPNzrpXTvU8/hqdefault.jpg",
+      "publishedAt": "2026-12-26T02:07:18Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "5wOONoFzr6s",
+      "title": "Every kid’s prize: a new wild friend to bring home 🐸🤣 #animals #wildlife #kid #funnyvideos",
+      "channelId": "UCKXX0XL1lBAGJOx9OOebdbA",
+      "channelTitle": "Funny animal_yy",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 103,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/5wOONoFzr6s/hqdefault.jpg",
+      "publishedAt": "2026-12-26T01:08:03Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "ScgyG6YKEME",
+      "title": "Her Mom’s Surprise Changed Her Life Forever! 🐶❤️ #shorts",
+      "channelId": "UCVOXQqNNH_wwQsxEn64f6xA",
+      "channelTitle": "Lunar Chronicle",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 179,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/ScgyG6YKEME/hqdefault.jpg",
+      "publishedAt": "2026-12-25T14:04:13Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "HktPc4RbB-U",
+      "title": "Chien Mignon Et Lapin 😍😍 #Shorts #Chien #Animaux",
+      "channelId": "UCmgvzBEkVJB1OD0Pr8TfoFQ",
+      "channelTitle": "Patte Pet",
+      "category": "animaux",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 15,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/HktPc4RbB-U/hqdefault.jpg",
+      "publishedAt": "2021-03-10T06:26:03Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "uBoX0UIJXzo",
+      "title": "🧡+💛+💖+💛 Cute Animals #short",
+      "channelId": "UCkQ42-YRJ8_htBvH1fAjYlw",
+      "channelTitle": "Mono",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 5,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/uBoX0UIJXzo/hqdefault.jpg",
+      "publishedAt": "2024-08-26T11:57:05Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "VccnpGy72dI",
+      "title": "Tiny Hippo’s Adorable Bath Time Cutest Baby Hippo Ever!",
+      "channelId": "UCgMGjpo7rsswDwyiLEWl87g",
+      "channelTitle": "Mini Viral World",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 10,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/VccnpGy72dI/hqdefault.jpg",
+      "publishedAt": "2025-07-11T15:30:18Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "MOvaDu3PSQg",
+      "title": "Cutest Baby and Puppy",
+      "channelId": "UCmWBfG3ahOpoC06ciiQWkJQ",
+      "channelTitle": "KEP GHAK ART",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 10,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/MOvaDu3PSQg/hqdefault.jpg",
+      "publishedAt": "2025-10-14T12:00:41Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "fE4RMK_yi7U",
+      "title": "Amaira ke favourite animals😂 #shorts #thegeetagurjar",
+      "channelId": "UCUL9We-R1aCC3GAe-RvOx5g",
+      "channelTitle": "The geeta gurjar",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 10,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/fE4RMK_yi7U/hqdefault.jpg",
+      "publishedAt": "2025-05-22T14:22:09Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "dioC4sSuJUE",
+      "title": "funny animal video 😂​ #shots #funny #animals #video",
+      "channelId": "UCd6PGucF5G_hyRtMHDpbl4g",
+      "channelTitle": "The Living Planet",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 8,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/dioC4sSuJUE/hqdefault.jpg",
+      "publishedAt": "2025-10-04T23:33:02Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "RtWi8X9fcX4",
+      "title": "Friendship between puppy and duckling and turtle #p74 #KCAnimals #shorts",
+      "channelId": "UCr7hA50kwpPOcd7XIcNDl0A",
+      "channelTitle": "KCAnimals",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 8,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/RtWi8X9fcX4/hqdefault.jpg",
+      "publishedAt": "2023-09-28T13:14:12Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "q-Ko7wdglqo",
+      "title": "Kiddo Wants to Share Whipped Cream with Corgi || ViralHog",
+      "channelId": "UC3339WgBDKIcxTfywuSmG8w",
+      "channelTitle": "ViralHog",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 10,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/q-Ko7wdglqo/hqdefault.jpg",
+      "publishedAt": "2021-05-25T19:39:24Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "1uSopbywEV8",
+      "title": "RABBIT, OMG Animals SOO Cute! AWW Cute baby animals, CUTEST moment of the Animal Planet 兔子 #573",
+      "channelId": "UCX_yK4CgEpX09ePItQ-iJ_w",
+      "channelTitle": "Animal Planet 兔子",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 10,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1uSopbywEV8/hqdefault.jpg",
+      "publishedAt": "2021-11-27T14:21:14Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "9TKxHUqWAo4",
+      "title": "Cat’s Street Mishap! Rescue needed! ❤️🐱💎!#shorts #funny #cat #cute #animals #comedy",
+      "channelId": "UCSB9hcJ7ELAj3fCz-5OL3Vg",
+      "channelTitle": "Animal Bunch",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 16,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/9TKxHUqWAo4/hqdefault.jpg",
+      "publishedAt": "2025-08-17T11:00:15Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "7r7cHNxMqBY",
+      "title": "cuddle me - otter baby falls instantly asleep 😍❤ #babyotter #cuteanimals #OtterLove",
+      "channelId": "UC77TrW6Y7YTu8JbppqQMYtQ",
+      "channelTitle": "Otter & Pals",
+      "category": "animaux",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 8,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/7r7cHNxMqBY/hqdefault.jpg",
+      "publishedAt": "2025-07-13T17:15:50Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "kGf3Xxj6oz4",
+      "title": "أغنية صغار الحيوانات البرية - قناة أسرتنا",
+      "channelId": "UCWIdqSQekeGmUWlSFeCiEnA",
+      "channelTitle": "Osratouna tv - قناة أسرتنا",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 168,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/kGf3Xxj6oz4/hqdefault.jpg",
+      "publishedAt": "2025-02-27T14:15:03Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "s8TP0EnVYeo",
+      "title": "صغار حيوانات المزرعة  | أغاني الأطفال وأناشيد للأطفال بالعربية الفصحى",
+      "channelId": "UCWIdqSQekeGmUWlSFeCiEnA",
+      "channelTitle": "Osratouna tv - قناة أسرتنا",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 167,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/s8TP0EnVYeo/hqdefault.jpg",
+      "publishedAt": "2025-10-16T11:15:06Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "LY6mHUvxgOo",
+      "title": "اغنية الحيوانات ما اجملها بالغابات | طفال كتاكيت بيبي",
+      "channelId": "UChDk1SYEDyC4s74mKwfBUKQ",
+      "channelTitle": "Katakit Baby TV",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 142,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/LY6mHUvxgOo/hqdefault.jpg",
+      "publishedAt": "2024-06-07T10:46:52Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "30mZOtjrdoU",
+      "title": "حيوانات لطيفه محتاجه اللي انا يدها اليفه جدا",
+      "channelId": "UCsWSv2ATv454AoXh6k_pKWw",
+      "channelTitle": "The King  - قناه الملك",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 5,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/30mZOtjrdoU/hqdefault.jpg",
+      "publishedAt": "2023-05-02T02:34:41Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "T6N36Pzp_Tg",
+      "title": "واو! حيوانات بحرية لطيفة بتحكي معنا  🌊🐙",
+      "channelId": "UCdGUugoPI81eOfFcwCem0Yw",
+      "channelTitle": "غفران _ ghufran",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 14,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/T6N36Pzp_Tg/hqdefault.jpg",
+      "publishedAt": "2026-12-25T19:07:38Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "gYRRtgUvG-o",
+      "title": "حيوانات كيوت - أجمل أغاني الأطفال التعليمية | حيوانات الغابة",
+      "channelId": "UCimfwLbj2dZ8Q8AA41404rw",
+      "channelTitle": "حيوانات الغابة",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 139,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/gYRRtgUvG-o/hqdefault.jpg",
+      "publishedAt": "2024-03-18T11:44:26Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "1FV2X5PMI3Y",
+      "title": "اغنية الحيوانات🥳 | اغاني اطفال بون بون",
+      "channelId": "UCX5b21fUAVtguXc_fLWXRzQ",
+      "channelTitle": "قناة بون بون - اغاني اطفال",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 163,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1FV2X5PMI3Y/hqdefault.jpg",
+      "publishedAt": "2023-05-18T09:52:32Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "L_6-Tl6TnqE",
+      "title": "🐶 أصوات حيوانات البيبي الكيوت 🐱🐥 | Cute Baby Animals & Animal Sounds for Kids",
+      "channelId": "UCDLtLivnLg7v8TWmH8f53Kg",
+      "channelTitle": "فضول ومرح",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 233,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/L_6-Tl6TnqE/hqdefault.jpg",
+      "publishedAt": "2026-10-23T05:15:19Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "4KWEjpx0zVo",
+      "title": "أسماء الحيوانات وصغارها للأطفال 🦁🐶🐴",
+      "channelId": "UCfOUKS_1BrEPF0XD90eKC-Q",
+      "channelTitle": "توتو نونو / Toto Nono 🌞 ",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 11,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/4KWEjpx0zVo/hqdefault.jpg",
+      "publishedAt": "2026-11-29T15:02:54Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "stUHLN09Mmc",
+      "title": "سنجاب |  سنجاب هديه |  Squirrfw  | قطة صغيرة   | حيوان متكلم | مزرعة الحيوانات",
+      "channelId": "UC1ASMQUDk0KS9UG7JAzomzw",
+      "channelTitle": "صالح الاحمد",
+      "category": "animaux",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 9,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/stUHLN09Mmc/hqdefault.jpg",
+      "publishedAt": "2023-10-07T08:53:49Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "ZABdjc5U7jY",
+      "title": "Cinq Petits Bébés - Comptines pour Bébé en Français et Dessin Animé",
+      "channelId": "UCSp2f6yQYuzOavit1V81pZA",
+      "channelTitle": "Le Monde de Little Angel Français - Comptines Bébé",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 210,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZABdjc5U7jY/hqdefault.jpg",
+      "publishedAt": "2019-08-06T07:45:00Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "k5t5UCeIcFM",
+      "title": "Dans ma Maison Sous Terre 🎶 | Chanson Enfants & Danse",
+      "channelId": "UCSjNG_TFw8RUNPfhA09fIMg",
+      "channelTitle": "Superkids - Eveil",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 118,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/k5t5UCeIcFM/hqdefault.jpg",
+      "publishedAt": "2026-03-26T21:12:45Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "qtBt6n-QqFs",
+      "title": "Si tu as d'la joie au cœur frappe des mains  #chanson #bébé #enfants | BB LouLou #shorts",
+      "channelId": "UC6C6EOYe_yy5D-Yj1rOUWrA",
+      "channelTitle": "BB LouLou - comptines et chansons",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 20,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/qtBt6n-QqFs/hqdefault.jpg",
+      "publishedAt": "2023-03-20T08:00:19Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "qyFAJ_gGJKQ",
+      "title": "Chaude Journée D'été ☀️☀️☀️ Cats Family en Français #animés #vidéosanimés #cartoon #shorts",
+      "channelId": "UCil6uAMf2IXD1SkiwZq3xhw",
+      "channelTitle": "Cats Family en Français",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 13,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/qyFAJ_gGJKQ/hqdefault.jpg",
+      "publishedAt": "2023-04-23T10:21:27Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "sIBtoBVCSlw",
+      "title": "COMPTINE ENFANT - UN ELEPHANT QUI SE BALANÇAIT 🐘",
+      "channelId": "UCSjNG_TFw8RUNPfhA09fIMg",
+      "channelTitle": "Superkids - Eveil",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 156,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/sIBtoBVCSlw/hqdefault.jpg",
+      "publishedAt": "2026-04-15T18:11:38Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "kL2pQz_Kw4w",
+      "title": "Bluey - Moment Magique : Course-poursuite de gribouillis",
+      "channelId": "UCJ9JIVGOL07BqXp0CoG83fw",
+      "channelTitle": "Disney Junior FR",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 177,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/kL2pQz_Kw4w/hqdefault.jpg",
+      "publishedAt": "2022-11-15T16:00:22Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "02XKnBkSogc",
+      "title": "Oui, les oiseaux font ça...",
+      "channelId": "UCroNr00O68n25IqSNapMK8w",
+      "channelTitle": "Netflix France",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 62,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/02XKnBkSogc/hqdefault.jpg",
+      "publishedAt": "2025-03-23T10:19:17Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "CBgZ74VetTs",
+      "title": "Booba danse le Jingle Bell Rock 🔔🎄 #Shorts #Booba #DessinsAnimés",
+      "channelId": "UCE6LObtIIyUymAejzHJ73GA",
+      "channelTitle": "Super Toons TV - Dessins Animés en Français",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 12,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/CBgZ74VetTs/hqdefault.jpg",
+      "publishedAt": "2024-12-14T13:30:05Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "1ij2F5qPPBo",
+      "title": "Muffin rejoint la bibliothèque 📚 | Bluey Français Chaîne Officielle",
+      "channelId": "UCrGR1w7FATM8OiK_EzN3GAw",
+      "channelTitle": "Bluey - Français Chaîne Officielle",
+      "category": "dessins-animes",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 14,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1ij2F5qPPBo/hqdefault.jpg",
+      "publishedAt": "2024-08-24T10:00:01Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "G8NVi4eK1dU",
+      "title": "Pink Cartoon Car Ride at the Arcade",
+      "channelId": "UCXRVbdIXJ6zofieaQ9Q6M6g",
+      "channelTitle": "Yes Papa",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 5,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/G8NVi4eK1dU/hqdefault.jpg",
+      "publishedAt": "2026-09-19T09:11:11Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "1Zcvyft5-dQ",
+      "title": "Even bees love chocolate! 💖🍫 #Wellbeeing #MashaAndTheBear #Shorts #cartoonforkids #kids",
+      "channelId": "UCu59yAFE8fM0sVNTipR4edw",
+      "channelTitle": "Masha and The Bear",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 16,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1Zcvyft5-dQ/hqdefault.jpg",
+      "publishedAt": "2024-07-27T08:00:01Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "-36bn1lOHpA",
+      "title": "The Muslim Boy | 🕌 Muffin Man Islamic Version | Islamic Nursery Rhymes for Kids | Muslim Kids Song",
+      "channelId": "UCwraGdemfBY-XDx1Z1q1o5g",
+      "channelTitle": "Deen Kids TV - English",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 192,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/-36bn1lOHpA/hqdefault.jpg",
+      "publishedAt": "2026-07-10T05:15:33Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "UH3LZixx-VA",
+      "title": "Father Daughter Connection♥️ #shorts #aivideo",
+      "channelId": "UC5ZZGM42WgVi0zlFWWkxpZw",
+      "channelTitle": "Mery Badalian",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 22,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/UH3LZixx-VA/hqdefault.jpg",
+      "publishedAt": "2026-10-15T14:00:21Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "0k9asDabg_0",
+      "title": "Cute shorts 😍🤪🌸🤠🥳💝🍭🥰 #cartoon #kids",
+      "channelId": "UCN4pPRLaLMcmQVc18Li80Qw",
+      "channelTitle": "Father-daughter show",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 10,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/0k9asDabg_0/hqdefault.jpg",
+      "publishedAt": "2026-10-28T10:46:42Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "e1iTWvSzyDQ",
+      "title": "Jingle Bells Hindi | Part 1 | Christmas Nursery Rhymes Cartoon | Jamure Kids",
+      "channelId": "UCWBiunDxLVYV4I6Tuen7GFg",
+      "channelTitle": "Jamure Kids - Hindi Nursery Rhymes",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 43,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/e1iTWvSzyDQ/hqdefault.jpg",
+      "publishedAt": "2026-12-23T03:45:13Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "5t6myhal5-0",
+      "title": "Motu Patlu cartoon cartoon || dudi dudi dam dam song || trending cartoon #funny #cartoon #ABCD #XYZ",
+      "channelId": "UCqxqcDFYl-JEGNl8SLz5c6A",
+      "channelTitle": "Raghuveer Baida ",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 6,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/5t6myhal5-0/hqdefault.jpg",
+      "publishedAt": "2026-09-06T05:19:33Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "bW2uNkZUHag",
+      "title": "hand wash rhyme #islamickids #tinydeenisouls #cute #baby #cartoon #kids #aajkasonekabhavbataen",
+      "channelId": "UCL_FwkZXN_QDpPBTGKN8qWQ",
+      "channelTitle": "Tiny Deeni Souls",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 11,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/bW2uNkZUHag/hqdefault.jpg",
+      "publishedAt": "2026-09-23T06:00:25Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "omvZAJeTV8k",
+      "title": "Masti rukhni nhi chahiye with 📜⛵Happiest Diwali ✨🪔 #cartoonsnacks #animation #dipavali",
+      "channelId": "UCe-FRVDPmt6dKEIMMt3v83g",
+      "channelTitle": "Cartoon Snacks",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 43,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/omvZAJeTV8k/hqdefault.jpg",
+      "publishedAt": "2026-11-07T12:41:06Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "KodJAKmZS08",
+      "title": "Don't Feel Jealous Song | Hokie Pokie Kids Videos | Shorts | №1",
+      "channelId": "UC-r_ZRU8EMeg0Jz6fGhqyLQ",
+      "channelTitle": "Hokie Pokie",
+      "category": "dessins-animes",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 33,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/KodJAKmZS08/hqdefault.jpg",
+      "publishedAt": "2024-10-15T06:00:09Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "wQamArsG1yc",
+      "title": "🌳💧 مغامرة أصدقاء الغابة | من أوقف مياه البركة؟! 😱 | كرتون أطفال",
+      "channelId": "UCr8yZKCiXTLWU0m9_kJvwyw",
+      "channelTitle": "Alam Maryam",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 199,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/wQamArsG1yc/hqdefault.jpg",
+      "publishedAt": "2026-10-06T12:00:10Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "iW1gtfI4Ufk",
+      "title": "في المزرعة أحلى  مزارع - أصوات الحيوانات | اغاني اطفال | ليا تشاتشا | LiaChaCha",
+      "channelId": "UCsS8NSHvp7euRZOQMTAtvGg",
+      "channelTitle": "أغاني أطفال - LiaChaCha Arabic",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 169,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/iW1gtfI4Ufk/hqdefault.jpg",
+      "publishedAt": "2024-10-29T11:00:55Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "x9LcZjyQOBE",
+      "title": "مشمش خد حقنه كبيره🐱😂 #cartoon #animals #disney #أطفال #sports #الظروف #كرتون",
+      "channelId": "UCz7R26uGJ2bxtRTvMBjj0og",
+      "channelTitle": "Mishmish AI Stories",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 20,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/x9LcZjyQOBE/hqdefault.jpg",
+      "publishedAt": "2025-09-07T09:33:52Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "_aZtxywzWZA",
+      "title": "دق الباب 🚪 في منزل أنثى السنجاب | أمهات الحيوانات وصغارها 🐄🐐🐎🐪 | أغاني الأطفال",
+      "channelId": "UCWIdqSQekeGmUWlSFeCiEnA",
+      "channelTitle": "Osratouna tv - قناة أسرتنا",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 127,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/_aZtxywzWZA/hqdefault.jpg",
+      "publishedAt": "2026-12-03T11:15:39Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "t9UVx2ZervM",
+      "title": "دق دق الباب الثعلب والذئب -  أغاني أطفال - قناة أسرتنا",
+      "channelId": "UCWIdqSQekeGmUWlSFeCiEnA",
+      "channelTitle": "Osratouna tv - قناة أسرتنا",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 121,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/t9UVx2ZervM/hqdefault.jpg",
+      "publishedAt": "2024-01-18T14:15:03Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "sDAUfOVi5BY",
+      "title": "أغنية ماما زمانها جاية  - رسوم متحركة ممتعة للأطفال).",
+      "channelId": "UCKlzJqsmA4TCvqDvV0SHbqA",
+      "channelTitle": "مهلبية كيدز-Mahalabia Kids",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 153,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/sDAUfOVi5BY/hqdefault.jpg",
+      "publishedAt": "2026-01-09T19:47:25Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "E9sHLBCrKTo",
+      "title": "LIVE 🔴 ماشا والدب 🐻👱‍♀️ رسوم متحركة للأطفال 💃 تحدي الرقص! 🕺 من هو الراقص الأفضل؟",
+      "channelId": "UCpm9UA5N0Y9Kv1FJNtnNlJA",
+      "channelTitle": "ماشا و الدب",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "8-12"
+      ],
+      "durationSeconds": 39610,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/E9sHLBCrKTo/hqdefault.jpg",
+      "publishedAt": "2026-12-26T21:19:32Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "2gtqCNwQQBI",
+      "title": "لولو فين دماغ الجدة جراني #cartoon #trend #رسوم_متحركة #لولو",
+      "channelId": "UC9mt9dVdxb47tIJEeRSqbQg",
+      "channelTitle": "حواديت أبلة طماطم",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 15,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/2gtqCNwQQBI/hqdefault.jpg",
+      "publishedAt": "2026-07-09T17:48:11Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "zbxKYMD3i2w",
+      "title": "كرتون قطة للأطفال 🐱 القطقوطة راحت فين؟ قصة مضحكة عن الخوف من الضلمة | قطاقيط بيبي",
+      "channelId": "UC7peB8vNYwOJUxCCL1K_Lqw",
+      "channelTitle": "QataQit baby - قطاقيط بيبي",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 160,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/zbxKYMD3i2w/hqdefault.jpg",
+      "publishedAt": "2026-12-25T08:00:10Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "QiN4H-OYWxM",
+      "title": "لولو وبونبو يكتشفان سر المحافظة على الماء 💧#اكسبلور #ترند #اطفال #kids #shorts",
+      "channelId": "UCSA2UYF19Vs0f_s6ZJ7zq1A",
+      "channelTitle": "شَخبطة كيدز",
+      "category": "dessins-animes",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 11,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/QiN4H-OYWxM/hqdefault.jpg",
+      "publishedAt": "2026-12-01T14:00:26Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "zYGPZlo-BlM",
+      "title": "Scientifique Magique – Chanson Française pour Enfants | Découvrons la Science Amusante ! 🔬🌈",
+      "channelId": "UCC7DKscLCLlmpZQmQZ4572g",
+      "channelTitle": "FrenchDotKids",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 132,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/zYGPZlo-BlM/hqdefault.jpg",
+      "publishedAt": "2025-10-22T16:30:33Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "LvFflTvU6Ww",
+      "title": "🌈 DIY Rainbow Bubbles Experiment | Fun Kids Science Craft",
+      "channelId": "UCBPyLmfizgShmttJWJN9cpg",
+      "channelTitle": "Smart Start with Miss Daisy",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 29,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/LvFflTvU6Ww/hqdefault.jpg",
+      "publishedAt": "2025-08-31T12:00:39Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "eOy_etZgOp0",
+      "title": "EASY SCIENCE EXPERIMENTS to do at home for Kids ",
+      "channelId": "UCY3Vpa-dY94AsCbgOraH3Iw",
+      "channelTitle": "Amir and Alyna ",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 95,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/eOy_etZgOp0/hqdefault.jpg",
+      "publishedAt": "2026-01-11T00:42:19Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "tZ-S5Rl-CVw",
+      "title": "Eau chaude VS Eau Froide ! #science #apprendre #education #scienceexperiment #experience #eau",
+      "channelId": "UCbdwaLd91oU_tWcHJn9-hdg",
+      "channelTitle": "Gauthier Dm - Science",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "8-12"
+      ],
+      "durationSeconds": 51,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/tZ-S5Rl-CVw/hqdefault.jpg",
+      "publishedAt": "2024-02-21T12:11:00Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "-O42y9qkIlM",
+      "title": "Fizzy Earth STEM Activity for Kids #science #shorts #steam",
+      "channelId": "UCewxlL-N7fUipQxN_9Dhd3A",
+      "channelTitle": "EYR",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 13,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/-O42y9qkIlM/hqdefault.jpg",
+      "publishedAt": "2025-05-14T13:05:45Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "Xn7I7VOnVOA",
+      "title": "Comment faire l'expérience du TOURBILLON ?",
+      "channelId": "UCbdwaLd91oU_tWcHJn9-hdg",
+      "channelTitle": "Gauthier Dm - Science",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "8-12"
+      ],
+      "durationSeconds": 29,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Xn7I7VOnVOA/hqdefault.jpg",
+      "publishedAt": "2026-04-26T17:42:00Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "6RmNUgqLDuI",
+      "title": "Can You Guess What Happens? 🥛 Science Fun for Kids #kids",
+      "channelId": "UCufHAHS-XgqvdqOnVdwSaaA",
+      "channelTitle": "FundzyBits",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 32,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/6RmNUgqLDuI/hqdefault.jpg",
+      "publishedAt": "2026-12-22T08:00:39Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "0YVvGQxjo7E",
+      "title": "Faites des expériences scientifiques amusantes avec vos enfants ! 🧬 #science #amusement",
+      "channelId": "UCvrnKlbFN4ph7kKyrfhFQuQ",
+      "channelTitle": "Cali art'cali",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "8-12"
+      ],
+      "durationSeconds": 60,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/0YVvGQxjo7E/hqdefault.jpg",
+      "publishedAt": "2026-10-17T08:23:59Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "hiOyv0sGpGE",
+      "title": "Vider une bouteille en 5 SECONDES ! #education #science #experience",
+      "channelId": "UCbdwaLd91oU_tWcHJn9-hdg",
+      "channelTitle": "Gauthier Dm - Science",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "8-12"
+      ],
+      "durationSeconds": 35,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/hiOyv0sGpGE/hqdefault.jpg",
+      "publishedAt": "2023-06-18T08:21:01Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "Kd01YexybJs",
+      "title": "Une expérience SPECTACULAIRE ! #experience #facile #science #visuel #eau #education #apprendre",
+      "channelId": "UCbdwaLd91oU_tWcHJn9-hdg",
+      "channelTitle": "Gauthier Dm - Science",
+      "category": "sciences",
+      "language": "fr",
+      "ageBrackets": [
+        "8-12"
+      ],
+      "durationSeconds": 22,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Kd01YexybJs/hqdefault.jpg",
+      "publishedAt": "2023-07-30T09:00:10Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "xoAjJLxUxeU",
+      "title": "Go into space with a leaf blower! 🚀 #shorts",
+      "channelId": "UC4BzfoDeAwqdNckkp0htOuQ",
+      "channelTitle": "TAMU Physics & Astronomy",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 43,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/xoAjJLxUxeU/hqdefault.jpg",
+      "publishedAt": "2023-05-18T23:00:35Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "H1WWc0DWitw",
+      "title": "10 Fun Science Experiments For Kids",
+      "channelId": "UCPrbh_9pghzmzkI1wJJRv7Q",
+      "channelTitle": "Science Buddies",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 80,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/H1WWc0DWitw/hqdefault.jpg",
+      "publishedAt": "2021-07-07T17:54:31Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "NIclGqWPljM",
+      "title": "Blippi's Volcano Science Experiment! 3-2-1💥! #Blippi #shorts #experiment",
+      "channelId": "UC5PYHgAzJ1wLEidB58SK6Xw",
+      "channelTitle": "Blippi - Educational Videos for Kids",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 49,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/NIclGqWPljM/hqdefault.jpg",
+      "publishedAt": "2023-06-30T07:00:13Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "pPkCy250dPc",
+      "title": "WOW! Why Does the Egg Float? 🥚🌊 Fun Science for Kids #shorts",
+      "channelId": "UCUVf8mv6BYbyBh5gBKGiS-w",
+      "channelTitle": "SMILEY SPRINT",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 27,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/pPkCy250dPc/hqdefault.jpg",
+      "publishedAt": "2026-06-14T12:30:09Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "Kcu48Qsqr2I",
+      "title": "INK & WATER MAGIC! 🎨💧 DIY Science Experiment for Kids! #shorts",
+      "channelId": "UCW24VzH4Np5j597p8yzfD8A",
+      "channelTitle": "Fizzle Wop",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 18,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Kcu48Qsqr2I/hqdefault.jpg",
+      "publishedAt": "2025-03-14T13:00:26Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "Alegd3R7i6w",
+      "title": "Easy soap science experiment for kids! #science #experiment",
+      "channelId": "UCj7mQxv2dAm6mhyx8-kb5Xw",
+      "channelTitle": "Emily Calandrelli",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "8-12"
+      ],
+      "durationSeconds": 16,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Alegd3R7i6w/hqdefault.jpg",
+      "publishedAt": "2025-01-09T22:17:06Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "Tziuf7HzYA0",
+      "title": "Soap and Germs Experiment for Kids | Easy Science Activity | Twinkl USA",
+      "channelId": "UCc3LFn1fUFHxR5HQBUrbwJg",
+      "channelTitle": "Twinkl Teaching Resources - United States",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 27,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Tziuf7HzYA0/hqdefault.jpg",
+      "publishedAt": "2025-08-07T16:32:59Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "LLYMKK-RRvg",
+      "title": "🍋Make a Lemon Volcano - Fun Science Experiment For Kids💥| HooplaKidz How To #shorts",
+      "channelId": "UCxkkhCFRexEyFHUHEcH5Uzg",
+      "channelTitle": "HooplaKidz How To - Featuring Chiki Art",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 31,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/LLYMKK-RRvg/hqdefault.jpg",
+      "publishedAt": "2024-08-02T15:00:30Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "Kow4IWvJK6M",
+      "title": "Grow A Rainbow! | STEM For Kids | Science Experiment | #shorts",
+      "channelId": "UCKuOke3IVE2sG8hQCIm1Lfg",
+      "channelTitle": "GIGIL | STEM Activities for Kids",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 16,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Kow4IWvJK6M/hqdefault.jpg",
+      "publishedAt": "2021-05-08T00:07:46Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "kBOWBrt7Nbw",
+      "title": "Science Activity for Kids | STEM for Kids | #shorts",
+      "channelId": "UCKuOke3IVE2sG8hQCIm1Lfg",
+      "channelTitle": "GIGIL | STEM Activities for Kids",
+      "category": "sciences",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 17,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/kBOWBrt7Nbw/hqdefault.jpg",
+      "publishedAt": "2021-08-04T23:45:00Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "fBEcoKL3KvE",
+      "title": "عمليات أوتش - كيف تعمل رئتينا؟ | العلوم للأطفال",
+      "channelId": "UCVxuRizOxDaivVWLIdtcQ2g",
+      "channelTitle": "أوبريشن آوتش",
+      "category": "sciences",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 146,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/fBEcoKL3KvE/hqdefault.jpg",
+      "publishedAt": "2021-03-17T15:00:14Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "24hgCQAZFWM",
+      "title": "من نفخ البالون؟ 🎈😲 تجربة علمية ممتعة للأطفال",
+      "channelId": "UCquSEOVIsy5DQLzqNay6oQw",
+      "channelTitle": "Vivian Kids",
+      "category": "sciences",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 61,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/24hgCQAZFWM/hqdefault.jpg",
+      "publishedAt": "2026-03-28T19:58:21Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "1ZfOZPv1Zy4",
+      "title": "علوم للأطفال بطريقة ممتعة!  لماذا تطفو بعض الأشياء وتغرق أخرى؟ | تجارب علمية للأطفال 🧪🔍",
+      "channelId": "UCLoXOLuRdNdT_iuuNt9w9sQ",
+      "channelTitle": "ICartoons",
+      "category": "sciences",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 127,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1ZfOZPv1Zy4/hqdefault.jpg",
+      "publishedAt": "2026-10-27T22:19:37Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "bmQy89GumsM",
+      "title": "طريقة ممتعة للأطفال لمعرف تميز ألون الصحيح سبونج بوب ممتع للأطفال 🌈🥰 #funny #shortvideo",
+      "channelId": "UCe_jBmPwp1kGkbxOo1_nCJw",
+      "channelTitle": "Shorts kids 😍🌈",
+      "category": "sciences",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 17,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/bmQy89GumsM/hqdefault.jpg",
+      "publishedAt": "2026-12-07T06:20:33Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "RaiMhhyZg9k",
+      "title": "تجربه علميه ممتعه جدا للأطفال ❤#اختراع  #  #Shorts# #diy #recycling #craft #art #ideas #fwp",
+      "channelId": "UCZTioqyFJuTfZ5UZsrumMtQ",
+      "channelTitle": "اختراع",
+      "category": "sciences",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 44,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/RaiMhhyZg9k/hqdefault.jpg",
+      "publishedAt": "2025-12-23T18:00:26Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "lma6xLE4tPI",
+      "title": "🌈 Walking Water Rainbow Experiment – Fun Science with Miss Daisy!",
+      "channelId": "UCBPyLmfizgShmttJWJN9cpg",
+      "channelTitle": "Smart Start with Miss Daisy",
+      "category": "sciences",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 30,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/lma6xLE4tPI/hqdefault.jpg",
+      "publishedAt": "2025-02-12T13:01:12Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "FFLkBBXjBJM",
+      "title": "داخل مختبر العلوم | رحلة ممتعة للأطفال في عالم التجارب والاكتشاف بالذكاء الاصطناعي",
+      "channelId": "UCVs-R_bZeajTcDOmblR6nmg",
+      "channelTitle": "شروحات المعلمة لمى عناية ",
+      "category": "sciences",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 11,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/FFLkBBXjBJM/hqdefault.jpg",
+      "publishedAt": "2026-09-12T12:26:48Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "h47FNbtwtDc",
+      "title": "Apprendre à dessiner avec Ploumi 🖍️ | Comptine pour enfants – Ploumi",
+      "channelId": "UCJTKJ4jc_gAQueQzjcxOKAQ",
+      "channelTitle": "Comptines de Ploumi",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 147,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/h47FNbtwtDc/hqdefault.jpg",
+      "publishedAt": "2026-10-07T10:00:37Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "wYbhSZN1uW4",
+      "title": "Apprendre à dessiner le visage | Tutoriel",
+      "channelId": "UCvHwmWWQYaLTMKwAfLacenQ",
+      "channelTitle": "Familiscope TV",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 116,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/wYbhSZN1uW4/hqdefault.jpg",
+      "publishedAt": "2017-06-29T10:00:05Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "3M5ha67pB2A",
+      "title": "Comment Dessiner Une Carotte Étape Par Étape 🥕 Dessin Facile De Carotte",
+      "channelId": "UCavrrLaQwvIA50PxTLT6wQQ",
+      "channelTitle": "Dessins Super Faciles",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 47,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/3M5ha67pB2A/hqdefault.jpg",
+      "publishedAt": "2023-09-30T13:04:19Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "SHLbUpxgdL0",
+      "title": "Un #dessin #facile de #chien super #simple ! Idéal pour les #enfants #activite #ludique",
+      "channelId": "UCEXfR_CAntAjYaEF1WDvc3A",
+      "channelTitle": "Dessin Facile Tutos",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 61,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/SHLbUpxgdL0/hqdefault.jpg",
+      "publishedAt": "2023-01-05T17:06:04Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "sxdVy_pAKyM",
+      "title": "Elle a adoré 😻 #jouetsenfants#cadeaupourenfants #enfants #enfantsparents #dessin #dessiner",
+      "channelId": "UCyfZv-M--0iYnYGx-7gDs9Q",
+      "channelTitle": "SketchArty",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 12,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/sxdVy_pAKyM/hqdefault.jpg",
+      "publishedAt": "2025-03-22T05:49:03Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "uyofLn4_81E",
+      "title": "COMMENT DESSINER UNE GLACE ITALIENNE KAWAII",
+      "channelId": "UCvguBiw7WJ_cYh1grVxiBrw",
+      "channelTitle": "TutoDessin",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 238,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/uyofLn4_81E/hqdefault.jpg",
+      "publishedAt": "2018-08-07T08:20:32Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "IfemCGMJu9Y",
+      "title": "DESSINER UNE LICORNE - TUTORIEL DE DESSIN FACILE",
+      "channelId": "UCvguBiw7WJ_cYh1grVxiBrw",
+      "channelTitle": "TutoDessin",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 210,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/IfemCGMJu9Y/hqdefault.jpg",
+      "publishedAt": "2023-02-07T17:00:08Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "T-YeJerJx80",
+      "title": "Comment dessiner un singe incroyable avec le chiffre 3",
+      "channelId": "UCEXfR_CAntAjYaEF1WDvc3A",
+      "channelTitle": "Dessin Facile Tutos",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 61,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/T-YeJerJx80/hqdefault.jpg",
+      "publishedAt": "2024-07-12T15:36:48Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "9x3Ikv0ObNo",
+      "title": "COMMENT DESSINER UN COEUR AVEC UN RUBAN \"MAMAN\" - TUTO DESSIN",
+      "channelId": "UCvguBiw7WJ_cYh1grVxiBrw",
+      "channelTitle": "TutoDessin",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 152,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/9x3Ikv0ObNo/hqdefault.jpg",
+      "publishedAt": "2019-05-19T15:00:02Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "8UKcGAvylck",
+      "title": "Chenille Dessin et Coloriage pour les Enfants #8 | Comptines Et Chansons | À Bébé Chanson",
+      "channelId": "UCqs5QIfIYFWD4PrfrBYoI8w",
+      "channelTitle": "Joy Kids Art",
+      "category": "dessin",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 204,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/8UKcGAvylck/hqdefault.jpg",
+      "publishedAt": "2019-09-11T01:30:41Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "UW6H5dAPuhY",
+      "title": "How To Draw A Cute Ice Cream Cone",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelTitle": "Art for Kids Hub",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 213,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/UW6H5dAPuhY/hqdefault.jpg",
+      "publishedAt": "2017-01-25T13:47:47Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "1Q-2Bhua5AA",
+      "title": "🐱 Draw Cat from 5! #shorts #kids",
+      "channelId": "UCW24VzH4Np5j597p8yzfD8A",
+      "channelTitle": "Fizzle Wop",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 23,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1Q-2Bhua5AA/hqdefault.jpg",
+      "publishedAt": "2025-05-21T12:00:02Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "quUlfkOyH0g",
+      "title": "Duck Drawing | Drawing for kids | Small Duck with Yellow colour",
+      "channelId": "UCu6ZmU-vxltNObMI34ziC1A",
+      "channelTitle": "Karthiga's Gallery",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 16,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/quUlfkOyH0g/hqdefault.jpg",
+      "publishedAt": "2022-12-20T21:12:54Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "B44Koy1yQzY",
+      "title": "Hand Art Corn 🌽 🌽🌈 For Kids #shorts #handart #kidsvideos #kids #kidsdrawingart #craftforkids",
+      "channelId": "UCIwUT7LRhLu-o5Zt9pmBxKA",
+      "channelTitle": "Drawing Dayss",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 13,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/B44Koy1yQzY/hqdefault.jpg",
+      "publishedAt": "2025-03-20T08:34:58Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "zIYv-SQc6mE",
+      "title": "Watermelon 🍉 Easy Drawing For Kids #watermelon #trending #painting #kidstvforfun #shorts #drawing",
+      "channelId": "UCSvMzTIChRXN86Ks18bvJLQ",
+      "channelTitle": "Kids TV For Fun",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 11,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/zIYv-SQc6mE/hqdefault.jpg",
+      "publishedAt": "2025-05-07T05:30:34Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "WFcosJMh4Xc",
+      "title": "Rainbow House Coloring For Kids | Learn Colors #coloring #rainbow #house #shorts",
+      "channelId": "UC4gP967SVlUXAt2hz-dif6w",
+      "channelTitle": "Easy Kids Drawing Hindi ",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 22,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/WFcosJMh4Xc/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:30:35Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "LuCsigLsRb0",
+      "title": "Draw a Simple Mouse from Numbers and Letters for Kids 🐭 Easy Drawing #kids #drawing #shorts",
+      "channelId": "UCEQEZa79a3rLO45NFwcmXhQ",
+      "channelTitle": "Whiteboard Drawing EZ",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 25,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/LuCsigLsRb0/hqdefault.jpg",
+      "publishedAt": "2026-10-01T15:00:15Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "5GOFwmqQ7oU",
+      "title": "How To Draw A Cartoon Baby Chick",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelTitle": "Art for Kids Hub",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 216,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/5GOFwmqQ7oU/hqdefault.jpg",
+      "publishedAt": "2017-04-13T13:54:13Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "guLzSJFCUq0",
+      "title": "Easy Mouse Drawing For Kids !! Kids Drawing / Easy Steps.",
+      "channelId": "UCC4zPG_BVQ_TgHQmBpczHiA",
+      "channelTitle": "Smart Kids Corner",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 27,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/guLzSJFCUq0/hqdefault.jpg",
+      "publishedAt": "2024-07-23T05:09:50Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "OFrUZfyFsYQ",
+      "title": "How to Draw a Rainbow Like a Pro 🌈✨ #shorts #drawing #kids",
+      "channelId": "UCTkRSas9afBDvqOh7nhA4Dw",
+      "channelTitle": "ArtTime Ideas",
+      "category": "dessin",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 17,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/OFrUZfyFsYQ/hqdefault.jpg",
+      "publishedAt": "2026-02-01T12:31:32Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "fHm4SuGihBw",
+      "title": "رسم سهل // رسم بطيخ سهل وكيوت للمبتدئين والأطفال// رسم سهل للاطفال // رسم اطفال سهل// رسم",
+      "channelId": "UCWQOyDYNS8-1-TJIFVANVvQ",
+      "channelTitle": "رسم / روضه وعدن",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 85,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/fHm4SuGihBw/hqdefault.jpg",
+      "publishedAt": "2025-03-14T04:45:37Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "BUg53M98u_4",
+      "title": "كيف ترسم دب جميل للأطفال#shorts#",
+      "channelId": "UCNMsTUxqCXAzwqxtRtX-szg",
+      "channelTitle": "عائلة شعكوك للأطفال",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 29,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/BUg53M98u_4/hqdefault.jpg",
+      "publishedAt": "2023-10-29T15:53:03Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "sMoyLzZ0Fnk",
+      "title": "رسم سهل كيوت || كيف ترسم هيلو كيتي || تعلم رسم كيتي خطوة بخطوة للمبتدئين",
+      "channelId": "UCICu_9Wu5KU5BYnRfmVu5vg",
+      "channelTitle": "رسم X رسم",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 220,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/sMoyLzZ0Fnk/hqdefault.jpg",
+      "publishedAt": "2020-09-12T16:59:32Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "dEITG4LJLpQ",
+      "title": "رسم اطفال | رسم سيارة سهل للاطفال | تعليم الرسم للاطفال والمبتدئين",
+      "channelId": "UCuwSnLeApjw5rUj3ckGW0Sg",
+      "channelTitle": "ارسم والعب",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 70,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/dEITG4LJLpQ/hqdefault.jpg",
+      "publishedAt": "2020-07-25T11:22:02Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "EMkIOKLT55g",
+      "title": "رسم كرز خطوة بخطوة/رسم كرز كيوت بالخطوات/رسومات سهله/تعليم الرسم بالخطوات/رسم سهل/رسم كيوت/رسم بسيط",
+      "channelId": "UCH8U8a2kzdwv9ryhc-Zp5ZA",
+      "channelTitle": "رسم كيوت",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 225,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/EMkIOKLT55g/hqdefault.jpg",
+      "publishedAt": "2025-10-28T14:06:31Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "nPtKVjuO5YI",
+      "title": "كيف ترسم سحابة قوس قزح كيوت خطوة بخطوة / رسم سهل / تعليم الرسم || Cute Rainbow Cloud Drawing",
+      "channelId": "UCuwSnLeApjw5rUj3ckGW0Sg",
+      "channelTitle": "ارسم والعب",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 215,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/nPtKVjuO5YI/hqdefault.jpg",
+      "publishedAt": "2023-06-17T08:53:00Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "Ioyx-Irk8Ec",
+      "title": "رسم سهل جدا للاطفال للمبتدئين | تعلم كيفية و طريقة رسم سمكة سهلة || رسومات سهلة | تعليم الرسم",
+      "channelId": "UCiQf-LeinzBD4ajuH0EB3LQ",
+      "channelTitle": "رسم سهل",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 172,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Ioyx-Irk8Ec/hqdefault.jpg",
+      "publishedAt": "2022-08-30T13:19:53Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "9CbyNvbrxPs",
+      "title": "الرسم والتلوين للأطفال | كيفية رسم دونات | الرسم للأطفال | الأطفال ألوان الفيديو",
+      "channelId": "UCFBZOFHWS6KzfUhPAEy1gAQ",
+      "channelTitle": "تعلم الرسم و التلوين تلفزيون اللأطفال - Arabic",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 195,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/9CbyNvbrxPs/hqdefault.jpg",
+      "publishedAt": "2018-07-12T06:00:00Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "GUOcMMhsgMc",
+      "title": "كيفية رسم ايس كريم كيوت سهل خطوة بخطوة | رسم سهل | تعليم الرسم للمبتدئين",
+      "channelId": "UCuwSnLeApjw5rUj3ckGW0Sg",
+      "channelTitle": "ارسم والعب",
+      "category": "dessin",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 95,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/GUOcMMhsgMc/hqdefault.jpg",
+      "publishedAt": "2020-11-24T09:02:30Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "A_LksR8-3w8",
+      "title": "Che Che Kule – Version danse | Comptine africaine | Digit Kids",
+      "channelId": "UC0ykREVeiknP5hyry0yhXwA",
+      "channelTitle": "Digit Kids",
+      "category": "musique",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 89,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/A_LksR8-3w8/hqdefault.jpg",
+      "publishedAt": "2026-04-05T19:28:47Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "5S3YK0MIi-s",
+      "title": "Mon bébé va marcher | Chanson pour enfants | Les Beaugnons",
+      "channelId": "UCAH-lZ-lWSptTwlgdk6e1yg",
+      "channelTitle": "Les Beaugnons",
+      "category": "musique",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 144,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/5S3YK0MIi-s/hqdefault.jpg",
+      "publishedAt": "2026-03-04T16:00:13Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "OQS9sjczeKA",
+      "title": "JÉSUS M’AIME 💖 | Chant Chrétien Pour Enfants | Afrobeat Gospel Joyeux & Dansant",
+      "channelId": "UCcBY2Je9ice1Tw1IYPWA0qA",
+      "channelTitle": "LES ATELIERS D'ANDRÉ KID'S",
+      "category": "musique",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 237,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/OQS9sjczeKA/hqdefault.jpg",
+      "publishedAt": "2025-10-08T18:00:54Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "pg0oXRJ7g3g",
+      "title": "Cassi Cari - brosse-toi les dents | Hourra Chansons Pour Enfants - musique et vidéos éducatives",
+      "channelId": "UC6DXdzmmuT820k5h5ZpygQA",
+      "channelTitle": "Hourra Chansons Pour Enfants",
+      "category": "musique",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 133,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/pg0oXRJ7g3g/hqdefault.jpg",
+      "publishedAt": "2024-11-22T12:00:06Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "Dpdj-UwC-Rk",
+      "title": "Les mois de l’année - Chanson éducative pour enfants #apprendre #comptines #parents #prof #berceuse",
+      "channelId": "UCKG_7KqdGT4YceIh-lCfNUA",
+      "channelTitle": "Kidi Fun",
+      "category": "musique",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 18,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Dpdj-UwC-Rk/hqdefault.jpg",
+      "publishedAt": "2023-12-24T10:35:12Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "1T9b0cax6s4",
+      "title": "Ah les crocodiles",
+      "channelId": "UCq6jhYDQ2HBvEPIev8NDglw",
+      "channelTitle": "Comptines et chansons",
+      "category": "musique",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 191,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1T9b0cax6s4/hqdefault.jpg",
+      "publishedAt": "2013-07-20T04:01:27Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "6fEkk_MFI6Q",
+      "title": "BEACH TIME WITH JJ & HIS FRIENDS #cocomelon #nurseryrhymes #toys #trending #shortvideo #shorts",
+      "channelId": "UCDsA57An9F-57aEKw7eMaKA",
+      "channelTitle": "Herlyne Ven 🇨🇦",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 5,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/6fEkk_MFI6Q/hqdefault.jpg",
+      "publishedAt": "2025-05-23T00:58:13Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "Lz--qo9Ejz0",
+      "title": "Cute & Fun Cocomelon Microphone ABC Song  #cocomelon #shortvideo #toys #trending #shorts",
+      "channelId": "UCDsA57An9F-57aEKw7eMaKA",
+      "channelTitle": "Herlyne Ven 🇨🇦",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 5,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Lz--qo9Ejz0/hqdefault.jpg",
+      "publishedAt": "2025-10-17T10:30:16Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "FiXCxfWWwPo",
+      "title": "KIDZ BOP Kids - Dance Monkey (Official Music Video)",
+      "channelId": "UCVT_-zaehSM-8DMO5Gj3UuQ",
+      "channelTitle": "KIDZBOPMusicVEVO",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 206,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/FiXCxfWWwPo/hqdefault.jpg",
+      "publishedAt": "2020-02-14T21:00:10Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "9qroevrAOdU",
+      "title": "Baby Shark | Mommy Song | Nursery Rhymes & Kids Songs | KidZone Kingdom #nurseryrhymes #toddlersongs",
+      "channelId": "UC5iBHUPa1k-qR-RHhFnW8zA",
+      "channelTitle": "KidZone Kingdom - Nursery Rhymes & Kids Songs",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 9,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/9qroevrAOdU/hqdefault.jpg",
+      "publishedAt": "2025-07-17T11:00:17Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "jatFokXolD4",
+      "title": "Baby's First Words! 👶 Diaper Change Song | Mama & Dada | Kids Funny Songs",
+      "channelId": "UCo0ZBPbg3aVEO88tNwLwdDA",
+      "channelTitle": "Kids Funny Songs",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 88,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/jatFokXolD4/hqdefault.jpg",
+      "publishedAt": "2026-10-08T11:00:04Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "xw1y8mc5cWs",
+      "title": "Baby Dance - Scooby Doo Pa Pa (Music Video 4k HD)",
+      "channelId": "UCCApV_R8MO8FANdsJfGsYdw",
+      "channelTitle": "Vik4S",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 181,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/xw1y8mc5cWs/hqdefault.jpg",
+      "publishedAt": "2023-05-10T03:30:15Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "XqZsoesa55w",
+      "title": "Baby Shark Dance | #babyshark Most Viewed Video | Animal Songs | PINKFONG Songs for Children",
+      "channelId": "UCcdwLMPsaU2ezNSJU1nFoBQ",
+      "channelTitle": "Baby Shark - Pinkfong Kids’ Songs & Stories",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 137,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XqZsoesa55w/hqdefault.jpg",
+      "publishedAt": "2016-06-17T23:00:30Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "PJ2IDKK0auc",
+      "title": "music 🎶 music Funny little dance for big giggles 😍✨#viraldance #funnydance  #kidsvideos",
+      "channelId": "UCE5IpAJY22fFRX0pEwVyutw",
+      "channelTitle": "FairyRhymeTalkies",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 11,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/PJ2IDKK0auc/hqdefault.jpg",
+      "publishedAt": "2026-01-08T06:08:13Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "jBbG18Z0LOU",
+      "title": "Boo Boo Song 🩹 | Mosquito Bite & Band-Aid | Kids Funny Songs",
+      "channelId": "UCo0ZBPbg3aVEO88tNwLwdDA",
+      "channelTitle": "Kids Funny Songs",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 139,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/jBbG18Z0LOU/hqdefault.jpg",
+      "publishedAt": "2026-10-25T11:00:34Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "d9OV_youpfE",
+      "title": "Bismillah Song for Kids | Islamic Nursery Rhyme | Good manners song | Deen Kids TV",
+      "channelId": "UCwraGdemfBY-XDx1Z1q1o5g",
+      "channelTitle": "Deen Kids TV - English",
+      "category": "musique",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 205,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/d9OV_youpfE/hqdefault.jpg",
+      "publishedAt": "2026-10-03T05:15:38Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "4tXu-h-yWA4",
+      "title": "أغنية جمل جمل | قناة تيونز كيدز - Tunes Kids",
+      "channelId": "UCN4McYJjT6KtaRDarrTqy3Q",
+      "channelTitle": "Tunes Kids",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 164,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/4tXu-h-yWA4/hqdefault.jpg",
+      "publishedAt": "2020-11-12T12:29:45Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "VioV3Z6q9AU",
+      "title": "اغنيه الخواريف | خواريف العيد | اغنيه الحيوانات 🐐 | #goat  #shorts",
+      "channelId": "UCis0-TwpO7G4JLqeCBNoJnA",
+      "channelTitle": "عبدو الاحمد",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 5,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/VioV3Z6q9AU/hqdefault.jpg",
+      "publishedAt": "2024-04-07T12:02:41Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "QW59PHgF8io",
+      "title": "أغنية يلا كلنا زقفة | قناة وناسة",
+      "channelId": "UCiRfBu1ymNpygUgpvGzVr_w",
+      "channelTitle": "قناة وناسة -  Wanasah TV",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 106,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/QW59PHgF8io/hqdefault.jpg",
+      "publishedAt": "2020-01-22T12:44:54Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "7oxgAzgZSUY",
+      "title": "طلعوا سنيناته | أغاني أطفال | Dot kids | دوت كيدز",
+      "channelId": "UCBySG8oVOd1PrTMcRRsDEWA",
+      "channelTitle": "dot kids",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 111,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/7oxgAzgZSUY/hqdefault.jpg",
+      "publishedAt": "2020-11-14T14:00:10Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "v_cxbKvFMxY",
+      "title": "أغنية ايس كريم ايس كريم - الفواكة | توتي فروتي",
+      "channelId": "UCDNDLngdoPx3gb2qUJp5_MQ",
+      "channelTitle": "توتي فروتي - Tutti Frutti",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 135,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/v_cxbKvFMxY/hqdefault.jpg",
+      "publishedAt": "2025-05-01T10:52:31Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "wYLKVEtfpMY",
+      "title": "اغنية القطه المشمشيه حلوه بس شقيه | اغاني اطفال بون بون",
+      "channelId": "UCX5b21fUAVtguXc_fLWXRzQ",
+      "channelTitle": "قناة بون بون - اغاني اطفال",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 128,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/wYLKVEtfpMY/hqdefault.jpg",
+      "publishedAt": "2023-02-03T09:18:50Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "iicUYDZ9m9M",
+      "title": "اغنية النونو مايعرف يحكي - اغاني اطفال - حبة طماطة",
+      "channelId": "UCpEohl11WyrXAaBiZfSjVMA",
+      "channelTitle": "Habet Tamata - حبة طماطة",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 110,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/iicUYDZ9m9M/hqdefault.jpg",
+      "publishedAt": "2026-12-26T11:00:30Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "SBNH6zsd44M",
+      "title": "أغنية مين متخبي؟! 🙈🍓 يا ترى مين ورا الغطا؟😢| اغاني اطفال عالم فلافي | Fluffy World",
+      "channelId": "UCKw287X2yZd2Ig-jxl5L69Q",
+      "channelTitle": "FluffyWorld عالم فلافي",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 109,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/SBNH6zsd44M/hqdefault.jpg",
+      "publishedAt": "2026-12-20T09:15:24Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "LaNbV2GI4yE",
+      "title": "🦊أغنية  ثعلوب دو دو دو 🎵 | أغنية عائلة ثعلوب للأطفال | أغاني الأطفال العربية | Baby Fox Song",
+      "channelId": "UCWIdqSQekeGmUWlSFeCiEnA",
+      "channelTitle": "Osratouna tv - قناة أسرتنا",
+      "category": "musique",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 138,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/LaNbV2GI4yE/hqdefault.jpg",
+      "publishedAt": "2026-07-29T23:00:04Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "oniUIlGTTvc",
+      "title": "L'espace avec Pomme & Plume 🚀 | Les planètes pour enfants #shorts",
+      "channelId": "UCvTn5yA7EScv5uDaSZ09MQQ",
+      "channelTitle": "Pomme & Plume",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 38,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/oniUIlGTTvc/hqdefault.jpg",
+      "publishedAt": "2026-12-17T22:21:25Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "_s_VX24wo_Q",
+      "title": "Pitou visite l'espace 🚀 Les planètes pour enfants #shorts",
+      "channelId": "UCOLLIzajWAKEQSa2jlKqURQ",
+      "channelTitle": "Univers merveilleux pour les enfants.",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 39,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/_s_VX24wo_Q/hqdefault.jpg",
+      "publishedAt": "2026-11-16T12:23:50Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "a2_IazmLA0I",
+      "title": "🇫🇷 Les planètes du système solaire en français #apprendre #enfants #education #debutant",
+      "channelId": "UCKG_7KqdGT4YceIh-lCfNUA",
+      "channelTitle": "Kidi Fun",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 26,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/a2_IazmLA0I/hqdefault.jpg",
+      "publishedAt": "2026-03-23T20:16:00Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "0xzxjuss9JE",
+      "title": "La Danse des Planètes 🪐 | Chanson Enfant Système Solaire | Comptine Éducative",
+      "channelId": "UCn2xYC2Dn5AA07iMascb8Ew",
+      "channelTitle": "LunaKids ",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 140,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/0xzxjuss9JE/hqdefault.jpg",
+      "publishedAt": "2026-02-11T08:15:00Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "O6Hb6_HpXiA",
+      "title": "La chanson des planètes | notre système solaire en français pour les enfants by Kids Tv",
+      "channelId": "UC_CE5uL8tsIPsWCt4D8wc8A",
+      "channelTitle": "Kids Tv Française - chansons de bébé",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 136,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/O6Hb6_HpXiA/hqdefault.jpg",
+      "publishedAt": "2020-04-30T15:00:30Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "9wG18lnIOhk",
+      "title": "Les Planètes du Système Solaire 🪐🌍 | Chanson Éducative pour Enfants | Découvrons l’Espace #shorts",
+      "channelId": "UCtRtBb_kFALMmAo2y_8RJTQ",
+      "channelTitle": "Baby Rainbow Français - Chanson pour Enfants",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 80,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/9wG18lnIOhk/hqdefault.jpg",
+      "publishedAt": "2026-12-05T16:20:42Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "QtuGlnXfAMg",
+      "title": "Si les planètes remplaçaient la Lune",
+      "channelId": "UCsXhQzWUJAUMfSD9GEfyg_A",
+      "channelTitle": "Yann Oubatche",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 48,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/QtuGlnXfAMg/hqdefault.jpg",
+      "publishedAt": "2023-04-20T16:00:25Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "BBzB7mWZUYY",
+      "title": "🌞🪐Le Système Solaire expliqué aux enfants | Planètes, Soleil et Astéroïdes",
+      "channelId": "UCQeCCPgfTxJ1NELnyQz2XIQ",
+      "channelTitle": "Super Fratrie",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 164,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/BBzB7mWZUYY/hqdefault.jpg",
+      "publishedAt": "2025-07-25T01:47:39Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "s23JKQP_O1w",
+      "title": "🌍 Les 8 Planètes du Système Solaire 🪐 | Chanson Éducative pour Enfants | Robo",
+      "channelId": "UCfcwDWYTSlmck2S7yD2Sz1A",
+      "channelTitle": "Youpilou ",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 154,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/s23JKQP_O1w/hqdefault.jpg",
+      "publishedAt": "2026-11-11T22:01:33Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "BQJ6tXve7cI",
+      "title": "🪐 Reconnais-tu cette planète ? 🚀 Quiz espace pour enfants | Apprendre le système solaire #Shorts",
+      "channelId": "UCAeZFRmBPcqhR6GOjfwvJLw",
+      "channelTitle": "La bande des doudous",
+      "category": "espace",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 45,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/BQJ6tXve7cI/hqdefault.jpg",
+      "publishedAt": "2026-12-12T16:40:47Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "yqjkOIxJYUQ",
+      "title": "BABY PLANETS 👶🪐🌎👶 | Planet order | Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune #atoyday",
+      "channelId": "UCpFsQcFDd6UxnzFuXn1gDzg",
+      "channelTitle": "A TOY DAY",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 24,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/yqjkOIxJYUQ/hqdefault.jpg",
+      "publishedAt": "2025-04-02T10:01:23Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "jRhnKXoX24o",
+      "title": "Planets Song | Zoom Zoom Zoom. We're Traveling Around the Sun | The Kiboomers",
+      "channelId": "UCLy6-72NzYpFztbJ7jNEMkg",
+      "channelTitle": "The Kiboomers - Kids Music Channel",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 183,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/jRhnKXoX24o/hqdefault.jpg",
+      "publishedAt": "2025-01-31T13:15:06Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "mQrlgH97v94",
+      "title": "The Planet Song - 8 Planets of the Solar System Song for Kids | KidsLearningTube",
+      "channelId": "UC7EFWpvc1wYuUwrtZ_BLi9A",
+      "channelTitle": "KLT",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 189,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/mQrlgH97v94/hqdefault.jpg",
+      "publishedAt": "2015-03-09T22:30:18Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "ZHAqT4hXnMw",
+      "title": "Outer Space: \"We are the Planets,\" The Solar System Song by StoryBots | Netflix Jr",
+      "channelId": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channelTitle": "Netflix Jr.",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 119,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZHAqT4hXnMw/hqdefault.jpg",
+      "publishedAt": "2013-08-02T18:23:02Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "l-0_CC_1OxI",
+      "title": "WHAT IF the Planets Changed Colours? | Planets and Space for Kids | Solar System",
+      "channelId": "UCfNE0mi5DnyXkxGexOej9rQ",
+      "channelTitle": "Toy Time Town",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 211,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/l-0_CC_1OxI/hqdefault.jpg",
+      "publishedAt": "2024-07-20T12:00:45Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "40IIc2T5E4M",
+      "title": "What Planets Are In The Solar System? 🪐 Fun Facts for Kids 🤓 #blippi #space #shorts",
+      "channelId": "UC_dpB5SImaseMZpLu8s-r7w",
+      "channelTitle": "Blippi Wonders - Educational Cartoons for Kids",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 14,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/40IIc2T5E4M/hqdefault.jpg",
+      "publishedAt": "2026-09-06T10:30:22Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "XqWWa5jOnHI",
+      "title": "Planet SIZES for BABY CHANT | Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+      "channelId": "UCpFsQcFDd6UxnzFuXn1gDzg",
+      "channelTitle": "A TOY DAY",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 18,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XqWWa5jOnHI/hqdefault.jpg",
+      "publishedAt": "2023-01-27T02:39:32Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "Y9gwIM1vFIo",
+      "title": "Sun Size Comparison | Planets for Kids | Solar System Size Comparison | Space #Shorts",
+      "channelId": "UCfNE0mi5DnyXkxGexOej9rQ",
+      "channelTitle": "Toy Time Town",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 35,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Y9gwIM1vFIo/hqdefault.jpg",
+      "publishedAt": "2023-04-22T12:00:22Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "rWk-iUta_lI",
+      "title": "Learn Planet SONG #shorts | Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+      "channelId": "UCpFsQcFDd6UxnzFuXn1gDzg",
+      "channelTitle": "A TOY DAY",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 17,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/rWk-iUta_lI/hqdefault.jpg",
+      "publishedAt": "2022-09-21T00:00:24Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "6I_itk9f2bY",
+      "title": "ROCKET PLANETS 🚀🪐🌎🚀| Planet order | Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune #atoyday",
+      "channelId": "UCpFsQcFDd6UxnzFuXn1gDzg",
+      "channelTitle": "A TOY DAY",
+      "category": "espace",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 26,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/6I_itk9f2bY/hqdefault.jpg",
+      "publishedAt": "2025-03-19T10:00:08Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "WqzwrbzSqyY",
+      "title": "أغنية الكواكب  | اغاني اطفال قناة أسرتنا | Osratouna TV",
+      "channelId": "UCWIdqSQekeGmUWlSFeCiEnA",
+      "channelTitle": "Osratouna tv - قناة أسرتنا",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 158,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/WqzwrbzSqyY/hqdefault.jpg",
+      "publishedAt": "2023-02-16T14:00:16Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "VrCcnDJIcKk",
+      "title": "الكواكب | بليبي بالعربي | كرتون اطفال وأغاني بليبي",
+      "channelId": "UCu7WS26vJdvMwHajtXoijSQ",
+      "channelTitle": "Blippi Arabic - برنامج بلبي كرتون اطفال",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 203,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/VrCcnDJIcKk/hqdefault.jpg",
+      "publishedAt": "2022-06-11T11:00:23Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "JE9pEFaGwJQ",
+      "title": "المجموعة الشمسية للأطفال 🪐☀️ | آدم ومشمش",
+      "channelId": "UC2mcPN2YDX31oaLnfZScx_g",
+      "channelTitle": "آدم ومشمش — أغاني أطفال عربية",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 165,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/JE9pEFaGwJQ/hqdefault.jpg",
+      "publishedAt": "2017-12-09T09:13:39Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "ZJWquNuQKIs",
+      "title": "أغنية الكواكب للأطفال مع ثعلوب",
+      "channelId": "UCBV-ptf9Vq6I2hueEwviHRg",
+      "channelTitle": "Tha3lob tv - قناة ثعلوب",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 124,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZJWquNuQKIs/hqdefault.jpg",
+      "publishedAt": "2026-09-26T10:45:04Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "gI0K8jo10yk",
+      "title": "أغنية الفضاء والكواكب للأطفال | مغامرات نجمة ⭐",
+      "channelId": "UCqZugXJf6L-xjqhNRS9lw7w",
+      "channelTitle": "مغامرات نجمة",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 196,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/gI0K8jo10yk/hqdefault.jpg",
+      "publishedAt": "2026-12-20T12:00:21Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "bYIbW0uraao",
+      "title": "الفضاء والكواكب مع زيزو | تعلم الفضاء والكواكب للأطفال | Space and Planets with Zizo #Shorts",
+      "channelId": "UCBIDygSTXOm4QhivQSdmxBw",
+      "channelTitle": "Let’s play and learn",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 89,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/bYIbW0uraao/hqdefault.jpg",
+      "publishedAt": "2026-12-24T06:15:33Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "b0JfXCWchA0",
+      "title": "الكواكب - طيور بيبي | Toyor Baby",
+      "channelId": "UCHAbNxkU837UAkZ-OPtdUUw",
+      "channelTitle": "toyorbabytv",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 144,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/b0JfXCWchA0/hqdefault.jpg",
+      "publishedAt": "2018-05-30T13:00:03Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "hJRSAPeSYVA",
+      "title": "رحلة إلى الفضاء مع لونا! دعونا نستكشف النجوم والكواكب ✨🌍🚀",
+      "channelId": "UCCASfGJ7ktemgGgFW84giDA",
+      "channelTitle": "Roya Kids - رؤيا كيدز",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 136,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/hJRSAPeSYVA/hqdefault.jpg",
+      "publishedAt": "2025-04-06T10:52:11Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "MvkRoGPszD8",
+      "title": "...الكوكب الأقرب لكل الكواكب هو",
+      "channelId": "UCmOYw10trBOxe7-BeqN5cDA",
+      "channelTitle": "SolarBalls بالعربي",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 106,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/MvkRoGPszD8/hqdefault.jpg",
+      "publishedAt": "2023-12-26T14:00:11Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "qhdCbA6cG9U",
+      "title": "بلوتو كوكب من جديد؟؟",
+      "channelId": "UCmOYw10trBOxe7-BeqN5cDA",
+      "channelTitle": "SolarBalls بالعربي",
+      "category": "espace",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 68,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/qhdCbA6cG9U/hqdefault.jpg",
+      "publishedAt": "2023-08-19T14:45:06Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "2USwTdQeCrw",
+      "title": "📋 Les Fiches de Milo - 7 Fiches pour Apprendre : Couleurs, Chiffres, Alphabet, Corps, Objets ",
+      "channelId": "UCDt1J9T6ySiINgG0gqr2xWg",
+      "channelTitle": "milo le petit chien ",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 37,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/2USwTdQeCrw/hqdefault.jpg",
+      "publishedAt": "2026-11-20T09:42:27Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "G_N-t_HeTYw",
+      "title": "Apprendre les couleurs en français - Maternelle",
+      "channelId": "UCZmercepKEGjU0vLkGMjP8A",
+      "channelTitle": "Les petites têtes",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 193,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/G_N-t_HeTYw/hqdefault.jpg",
+      "publishedAt": "2021-09-08T05:25:47Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "4dSNRXeWM1A",
+      "title": "Alphabet des Couleurs 🎨 | Apprendre les lettres avec les couleurs 🌈✨",
+      "channelId": "UCRQcannZeB8Krahjdd5mvvw",
+      "channelTitle": "KIDSAL",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 154,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/4dSNRXeWM1A/hqdefault.jpg",
+      "publishedAt": "2025-08-28T19:27:18Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "CZdFR-lV-Mc",
+      "title": "Apprendre les couleurs avec Dino & les trains | Apprendre les couleurs en français 🎨🦕🚆",
+      "channelId": "UCvU94wT-It4BkTXx7Fxg_Sg",
+      "channelTitle": "Learn with Dino - Français",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 155,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/CZdFR-lV-Mc/hqdefault.jpg",
+      "publishedAt": "2016-03-19T06:00:01Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "a4MptQ2u4xM",
+      "title": "Apprendre la lettre 1 et les couleurs",
+      "channelId": "UC0VRAbKDfjEBDsq6QCYK9mg",
+      "channelTitle": "Histoires Anonymes kids",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 51,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/a4MptQ2u4xM/hqdefault.jpg",
+      "publishedAt": "2026-10-30T20:43:47Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "161-3AFfDxk",
+      "title": "Bienvenue à l'école des petits génies ! #shorts #enfants #apprendre #alphabet #couleurs #dessinanimé",
+      "channelId": "UC3eDRVdwtbDrP796dNerUZg",
+      "channelTitle": "Comptines et petits génies💘",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 61,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/161-3AFfDxk/hqdefault.jpg",
+      "publishedAt": "2026-12-07T18:32:59Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "m5D_6ePU_sc",
+      "title": "Lulu aide sa maman 🍲 | Apprendre les chiffres, couleurs et lettres | Enfants 2-4 ans ",
+      "channelId": "UCoAJ7cuW3v_ufEUCNEtJnPQ",
+      "channelTitle": "Lulu🎀",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 121,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/m5D_6ePU_sc/hqdefault.jpg",
+      "publishedAt": "2026-10-23T23:41:34Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "bPrrN_BbFqM",
+      "title": "Lulu aide sa maman 🍲 | Apprendre les chiffres, couleurs et lettres | Enfants 2-4 ans ",
+      "channelId": "UCoAJ7cuW3v_ufEUCNEtJnPQ",
+      "channelTitle": "Lulu🎀",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 121,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/bPrrN_BbFqM/hqdefault.jpg",
+      "publishedAt": "2026-10-23T23:30:58Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "QcaB5f01tAA",
+      "title": "BIP BIP Le Bus des Couleurs 🚌 | Apprendre les Couleurs | Comptine Bébé Zalie et Elo",
+      "channelId": "UCdUdNHFWHpBz-K5u0IKShOw",
+      "channelTitle": "Bébé zalie et Elo - chanson enfant",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 203,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/QcaB5f01tAA/hqdefault.jpg",
+      "publishedAt": "2026-07-10T07:00:11Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "0cXvPJ_PVFY",
+      "title": "Apprendre les COULEURS en français -Vidéos éducatives en français pour enfants#1million",
+      "channelId": "UCG6n0Fa5YHjLLq3eWDpb6Eg",
+      "channelTitle": "maternelle kids",
+      "category": "apprentissage",
+      "language": "fr",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 148,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/0cXvPJ_PVFY/hqdefault.jpg",
+      "publishedAt": "2025-11-27T16:00:01Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "9D_qAu9NhvU",
+      "title": "Which Color Is This? 🖍️🌈 Learn Colors with Crayons for Kids! #shorts",
+      "channelId": "UCzbGTgro-zM9tvN6bODHkbg",
+      "channelTitle": "Happy Tots Preschool - Learn And Play",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 29,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/9D_qAu9NhvU/hqdefault.jpg",
+      "publishedAt": "2026-12-23T12:44:14Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "FaYG6tv_Y9I",
+      "title": "Let’s write & sing “The Vowels” Together #education #learning #learnenglish #shorts #forkids",
+      "channelId": "UCh1nNpWNVDH9vbW4GCasb0A",
+      "channelTitle": "HummyToons",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 31,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/FaYG6tv_Y9I/hqdefault.jpg",
+      "publishedAt": "2026-12-25T04:00:28Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "ZzbDlLQwzFc",
+      "title": "Learn Colors 🟥🟧🟨🟩🟦🟪 with Blocks! Uh oh! Don't knock the tower down! #shorts #cocomelon",
+      "channelId": "UCbCmjCuTUZos6Inko4u57UQ",
+      "channelTitle": "Cocomelon - Nursery Rhymes",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 20,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZzbDlLQwzFc/hqdefault.jpg",
+      "publishedAt": "2025-02-09T08:00:33Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "1P9SzINiadQ",
+      "title": "Learn the Vowels Letter with me #learning #education #learnenglish #shorts #kids",
+      "channelId": "UCh1nNpWNVDH9vbW4GCasb0A",
+      "channelTitle": "HummyToons",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 25,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/1P9SzINiadQ/hqdefault.jpg",
+      "publishedAt": "2026-12-22T04:00:38Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "SiyZMVxDHJU",
+      "title": "Learning Vowels and Colors Fun Way✨🌈 #shorts #kidslearning #kids #preschool",
+      "channelId": "UCL7MuTlNvVhCwQnAvj5dc4Q",
+      "channelTitle": "Pixel ART",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 25,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/SiyZMVxDHJU/hqdefault.jpg",
+      "publishedAt": "2026-11-09T11:48:47Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "Gq-i7dk0Sdo",
+      "title": "3D Alphabet Puzzle for Kids Lesson 41🔤🧩 | Can You Find It? #Shorts #alphabet #short #abcd",
+      "channelId": "UCR1U9HpyuniAhCVDOmo2MMA",
+      "channelTitle": "Fun learning with SazAM",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 17,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/Gq-i7dk0Sdo/hqdefault.jpg",
+      "publishedAt": "2026-12-24T04:57:41Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "yFklV9p_u2E",
+      "title": "Teaching your toddler colors is the same as teaching letter sounds #shorts",
+      "channelId": "UCVfjJYJI2vfNyG8iM8R5SSA",
+      "channelTitle": "Toddlers Can Read",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 21,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/yFklV9p_u2E/hqdefault.jpg",
+      "publishedAt": "2024-12-15T14:00:50Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "M7WzWnvcAPk",
+      "title": "Which Vehicle Is This? 🚌🚒 Learn About Transport with Happy Tots! 🚲⛵ #shorts",
+      "channelId": "UCzbGTgro-zM9tvN6bODHkbg",
+      "channelTitle": "Happy Tots Preschool - Learn And Play",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 28,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/M7WzWnvcAPk/hqdefault.jpg",
+      "publishedAt": "2026-12-25T12:33:23Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "3l5NeaewSW8",
+      "title": "Count 1 to 9 with Colors | Dotted Number Tracing & Writing for Kids #shorts #kids",
+      "channelId": "UC_E9D82Ow7FyuwHzS75ZISA",
+      "channelTitle": "Candy Suprise",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 13,
+      "madeForKids": false,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/3l5NeaewSW8/hqdefault.jpg",
+      "publishedAt": "2026-12-24T13:15:08Z",
+      "classification": "review",
+      "reason": "review_not_made_for_kids"
+    },
+    {
+      "videoId": "o04HM1InBIM",
+      "title": "Learn Colors🔴🟠🟡🟢🔵🟣 with Balls! Uh oh! Catch that ball! #shorts #cocomelon",
+      "channelId": "UCbCmjCuTUZos6Inko4u57UQ",
+      "channelTitle": "Cocomelon - Nursery Rhymes",
+      "category": "apprentissage",
+      "language": "en",
+      "ageBrackets": [
+        "2-4",
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 22,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/o04HM1InBIM/hqdefault.jpg",
+      "publishedAt": "2025-03-07T08:00:57Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "kiXpEuE1a6M",
+      "title": "أغنية تعليم الألوان بالعربية والإنجليزية للصغار 🎨✨ Teaching Colors in Arabic & English for Kids 🎨✨.",
+      "channelId": "UCBjnrBlKZmmI5HGa7IqMPIQ",
+      "channelTitle": "Bubble Bee Edutainment - بابل بيي للتعليم الترفيهي",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 169,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/kiXpEuE1a6M/hqdefault.jpg",
+      "publishedAt": "2025-09-29T16:56:11Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "dqA5SGxY1Hg",
+      "title": "أغنية قطار الألوان 🚂 | تعلم الألوان للأطفال | طم طم",
+      "channelId": "UChOQ_YphUJTEczNXMrUoucg",
+      "channelTitle": "Tam Tam TV",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 161,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/dqA5SGxY1Hg/hqdefault.jpg",
+      "publishedAt": "2026-10-03T10:30:15Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "TDxv6GXRSLs",
+      "title": "تعلم الألوان بالعربية للأطفال ~ طريقة سهلة",
+      "channelId": "UCUNlp4lVx9KxRyMDl1QwAjg",
+      "channelTitle": "abtaul kids",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 201,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/TDxv6GXRSLs/hqdefault.jpg",
+      "publishedAt": "2017-12-17T13:01:27Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "q_rz6SUb368",
+      "title": "تعلم الألوان باللغة الفرنسية للأطفال 🤹‍♀️🇫🇷Apprendre les couleurs en français",
+      "channelId": "UCxwvbPgC5Ritn8Zvm2K4-Cw",
+      "channelTitle": "Roma kids",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 207,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/q_rz6SUb368/hqdefault.jpg",
+      "publishedAt": "2021-08-05T05:00:28Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "gifwrHhhOCE",
+      "title": "تعلم الألوان مع السيارات باللغة  العربية  | تعليم الألوان للأطفال مع زكريا و زيكو",
+      "channelId": "UCtlcIZVBdFPSAtCoNZsTusg",
+      "channelTitle": "Learn with Zakaria - تعلم مع زكريا",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 171,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/gifwrHhhOCE/hqdefault.jpg",
+      "publishedAt": "2024-10-06T11:00:45Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "P7sQjaz2T94",
+      "title": "مغامرات مع نور وفلفل 🌈 تعليم الألوان والأرقام والحروف للأطفال | يسعدلي صباحكون",
+      "channelId": "UCF9QDk5kVmaJOwV-K9G26IQ",
+      "channelTitle": "الزمن الجميل",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 171,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/P7sQjaz2T94/hqdefault.jpg",
+      "publishedAt": "2026-12-15T15:13:59Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "fIMOkV63X5I",
+      "title": "Learn The Numbers In Arabic تعلم الارقام بالعربية - كارتون للاطفال",
+      "channelId": "UCBNpdyPuyiJCjgG80J7kO4Q",
+      "channelTitle": "Al Babyloni أطفال",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 208,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/fIMOkV63X5I/hqdefault.jpg",
+      "publishedAt": "2015-10-23T21:09:47Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "jUw8OHJz_Lk",
+      "title": "تعليم نطق الألوان للأطفال عمر سنة الى سنتين مع التكرار-مونتسوري-4 الوان احمر اصفر اخضر ازرق- نون تون",
+      "channelId": "UCx3IP089PFM5-6gyMuwPTjA",
+      "channelTitle": "نون تون - Noon Toon",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 145,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/jUw8OHJz_Lk/hqdefault.jpg",
+      "publishedAt": "2020-07-26T12:40:52Z",
+      "classification": "auto",
+      "reason": "auto_made_for_kids"
+    },
+    {
+      "videoId": "AdQCja4MBcY",
+      "title": "ألوان - طيور بيبي Toyor Baby",
+      "channelId": "UCHAbNxkU837UAkZ-OPtdUUw",
+      "channelTitle": "toyorbabytv",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 197,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/AdQCja4MBcY/hqdefault.jpg",
+      "publishedAt": "2016-09-11T16:47:32Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    },
+    {
+      "videoId": "cuAvYxbS048",
+      "title": "أغنية قطار الحروف العربية - قناة طم طم",
+      "channelId": "UChOQ_YphUJTEczNXMrUoucg",
+      "channelTitle": "Tam Tam TV",
+      "category": "apprentissage",
+      "language": "ar",
+      "ageBrackets": [
+        "5-7",
+        "8-12"
+      ],
+      "durationSeconds": 191,
+      "madeForKids": true,
+      "embeddable": true,
+      "thumbnailUrl": "https://i.ytimg.com/vi/cuAvYxbS048/hqdefault.jpg",
+      "publishedAt": "2025-01-18T14:30:17Z",
+      "classification": "review",
+      "reason": "review_duration_too_long"
+    }
+  ]
+}
