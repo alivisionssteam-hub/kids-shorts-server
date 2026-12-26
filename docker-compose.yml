@@ -1,0 +1,20 @@
+services:
+  kids-shorts-server:
+    build: .
+    container_name: kids-shorts-server
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8080"
+      DATA_DIR: "/app/data"
+      CONFIG_DIR: "/app/config"
+    ports:
+      # Publié en local uniquement : mettre un reverse proxy HTTPS devant
+      # pour un accès depuis Internet (voir README). Pour exposer
+      # directement, remplacer 127.0.0.1 par 0.0.0.0 en connaissance de cause.
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config:ro

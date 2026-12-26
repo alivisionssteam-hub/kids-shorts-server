@@ -1,0 +1,50 @@
+# Kids Shorts — Blueprint Render GRATUIT (phase de test uniquement).
+# Guide pas à pas pour Ali : DEPLOIEMENT_RENDER_GRATUIT.md
+# Aucun secret dans ce fichier : YOUTUBE_API_KEY et ADMIN_TOKEN sont
+# demandés par Render à la création initiale du Blueprint (sync: false)
+# et ne vivent que dans les variables d'environnement du service.
+# PORT n'est volontairement PAS fixé ici : Render fournit PORT et le
+# code l'écoute sur 0.0.0.0 (défaut Render 10000).
+services:
+  - type: web
+    name: kids-shorts-ali-server
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: YOUTUBE_API_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /app/data
+      - key: CONFIG_DIR
+        value: /app/config
+      # Budget dur quota (auto + admin) : 42 recherches/jour Pacifique
+      # par vie de processus = 2 actualisations complètes, sous les
+      # 100 gratuites de Google. Voir README, risque résiduel éphémère.
+      - key: SEARCH_DAILY_BUDGET
+        value: "42"
+      - key: AUTO_SEARCH_DAILY_BUDGET
+        value: "42"
+      - key: UNITS_DAILY_BUDGET
+        value: "100"
+      - key: MAX_RESULTS_PER_SEARCH
+        value: "10"
+      # Catalogue périmé après 12 h ; cooldown automatique 6 h (+ fenêtre
+      # déterministe de 6 h UTC dans le code).
+      - key: CATALOG_STALE_HOURS
+        value: "12"
+      - key: AUTO_REFRESH_COOLDOWN_HOURS
+        value: "6"
+      # Pas de planificateur interne sur le gratuit (le processus dort) :
+      # actualisation à la demande sur GET /api/v1/catalog.
+      - key: REFRESH_INTERVAL_HOURS
+        value: "0"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "120"
