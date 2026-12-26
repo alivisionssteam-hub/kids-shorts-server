@@ -1,0 +1,106 @@
+# Kids Shorts — génération quotidienne du catalogue YouTube et publication
+# sur GitHub Pages. Gratuit sur dépôt public, sans carte bancaire.
+#
+# Pourquoi deux mécanismes de publication ?
+# 1. Le workflow officiel GitHub Pages (configure-pages / upload-pages-
+#    artifact / deploy-pages) publie le dossier docs/ : c'est indispensable,
+#    car un commit poussé avec GITHUB_TOKEN ne déclenche PAS de build Pages
+#    depuis une branche.
+# 2. Le commit quotidien de docs/catalog.json garde le catalogue dans
+#    l'historique du dépôt (persistance, traçabilité) et constitue une
+#    activité régulière qui évite la désactivation du schedule après
+#    60 jours sans activité sur un dépôt public.
+#
+# Si la génération échoue (clé absente/invalide, quota, réseau), le job
+# échoue visiblement à cette étape : aucun commit, aucun déploiement, et
+# le catalogue déjà publié reste en ligne tel quel.
+#
+# Prérequis (voir GUIDE_GITHUB_PAGES.md) :
+# - Secret d'Actions YOUTUBE_API_KEY (Settings → Secrets and variables →
+#   Actions). Ne jamais écrire la clé dans un fichier du dépôt.
+# - Settings → Pages → Source : « GitHub Actions ».
+
+name: Kids Shorts — catalogue quotidien
+
+on:
+  schedule:
+    # Tous les jours à 04:17 UTC, soit 05:17 au Maroc (UTC+1 ; 04:17
+    # pendant la période Ramadan en UTC+0). Minute non ronde pour éviter
+    # le pic de charge GitHub de l'heure pile. L'heure est indicative :
+    # GitHub peut retarder les déclenchements planifiés.
+    - cron: "17 4 * * *"
+  # Déclenchement manuel : première publication et relances après correction.
+  workflow_dispatch:
+
+# Aucun déclencheur push : le commit du catalogue ne relance pas le
+# workflow (pas de boucle).
+
+# Une seule exécution à la fois ; une exécution en cours n'est jamais
+# annulée par la suivante (elle finit, puis la suivante démarre).
+concurrency:
+  group: kids-shorts-catalog
+  cancel-in-progress: false
+
+# Aucune permission par défaut au niveau du workflow : tout est déclaré
+# au niveau du job, au minimum nécessaire.
+permissions: {}
+
+jobs:
+  catalog:
+    name: Générer et publier le catalogue
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # commit quotidien de docs/catalog.json
+      pages: write # déploiement GitHub Pages
+      id-token: write # authentification OIDC du déploiement Pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          # Historique complet : nécessaire pour le pull --rebase avant push.
+          fetch-depth: 0
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Bibliothèque standard uniquement : aucune installation pip.
+      # La clé vient du secret d'Actions et n'est jamais affichée.
+      # En cas d'échec, le job s'arrête ici : ni commit, ni déploiement.
+      - name: Générer le catalogue (YouTube Data API v3)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 scripts/generate_catalog.py --output docs/catalog.json --config-dir config
+
+      - name: Commiter le catalogue s'il a changé
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/catalog.json
+          if git diff --cached --quiet; then
+            echo "Catalogue inchangé : aucun commit."
+          else
+            git commit -m "Kids Shorts : catalogue du $(date -u +%Y-%m-%d)"
+            # Évite les conflits si le dépôt a avancé entre-temps.
+            git pull --rebase origin "$BRANCH"
+            git push origin "HEAD:$BRANCH"
+          fi
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Préparer l'artefact Pages (dossier docs)
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+      - name: Déployer sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
