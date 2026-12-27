@@ -27,12 +27,15 @@
      l'API officielle YouTube Data API v3 — métadonnées uniquement, aucun
      téléchargement —, classe les vidéos candidates avec prudence
      (catégories, langues français/anglais/arabe, tranches d'âge,
-     classification automatique ou à valider par un parent), puis publie
-     le résultat ici, dans le fichier <code>catalog.json</code>.</p>
+     classification automatique ou à valider par un parent), fusionne
+     avec le catalogue précédent validé — objectif progressif : 5 000
+     vidéos uniques —, puis publie le résultat ici, dans le fichier
+     <code>catalog.json</code> (état de rotation : <code>state.json</code>).</p>
   <p>L'application Android Kids Shorts lit ce fichier en HTTPS pour
-     proposer aux parents un catalogue à jour. La date de génération et
-     le nombre de vidéos figurent dans le fichier lui-même
-     (champs <code>generatedAt</code> et <code>counts</code>).</p>
+     proposer aux parents un catalogue à jour. La date de génération, le
+     nombre de vidéos et la progression vers l'objectif figurent dans le
+     fichier lui-même (champs <code>generatedAt</code>,
+     <code>counts</code> et <code>meta</code>).</p>
   <p class="note">Vérification pour le parent ou le développeur :
      ouvrir <a href="catalog.json">catalog.json</a> doit afficher le
      catalogue au format JSON. Si la génération du jour échoue, le

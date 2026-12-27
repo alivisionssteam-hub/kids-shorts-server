@@ -1,48 +1,73 @@
-# Kids Shorts — catalogue GitHub Actions + GitHub Pages
+# Kids Shorts — catalogue massif GitHub Actions + GitHub Pages (V07)
 
-Paquet gratuit (dépôt public, sans carte bancaire) qui remplace le serveur :
-chaque jour, GitHub Actions génère le catalogue YouTube de Kids Shorts et le
-publie sur GitHub Pages. L'application Android lit ensuite `catalog.json` en
-HTTPS. Aucune clé API sur le téléphone, aucun serveur à héberger.
+Paquet gratuit (dépôt public, sans carte bancaire) : chaque jour, GitHub
+Actions fait grandir puis maintient un catalogue YouTube Kids Shorts
+jusqu'à **5 000 vidéos uniques**, et le publie sur GitHub Pages.
+L'application Android lit `catalog.json` en HTTPS. Aucune clé API sur le
+téléphone, aucun serveur à héberger, aucun secret nouveau (seul le secret
+existant `YOUTUBE_API_KEY`).
 
-**Pour installer : suivre [GUIDE_GITHUB_PAGES.md](GUIDE_GITHUB_PAGES.md)
-pas à pas.** Rien n'est en ligne tant que ces étapes ne sont pas faites.
+**Pour mettre à jour : suivre [GUIDE_GITHUB_PAGES.md](GUIDE_GITHUB_PAGES.md)
+pas à pas.** L'archive V07 ne contient volontairement ni
+`docs/catalog.json` (graine actuelle à conserver) ni `docs/state.json`
+(créé à la première exécution).
 
 ## Contenu
 
 | Chemin | Rôle |
 |---|---|
-| `.github/workflows/catalog.yml` | Workflow quotidien (04:17 UTC) + lancement manuel : génération, commit du catalogue, déploiement Pages officiel |
-| `scripts/generate_catalog.py` | Générateur Python, bibliothèque standard uniquement (aucune dépendance) |
-| `config/trusted_channels.json` | Chaînes de confiance (livré vide) |
+| `.github/workflows/catalog.yml` | Workflow quotidien (04:17 UTC) + lancement manuel avec budgets optionnels : génération, commit catalogue+état, déploiement Pages officiel |
+| `scripts/generate_catalog.py` | Générateur V07, bibliothèque standard uniquement |
+| `config/trusted_channels.json` | Chaînes approuvées parents côté générateur (livré vide, format enrichi catégorie/langue/âges) |
 | `config/blocked_channels.json` | Chaînes bloquées (livré vide) |
-| `docs/catalog.json` | Catalogue publié (vide et valide au départ, remplacé chaque jour) |
 | `docs/index.html` | Page d'état publique, sans vidéo |
-| `tests/test_generate_catalog.py` | Tests `unittest`, transport YouTube simulé |
-| `GUIDE_GITHUB_PAGES.md` | Guide d'installation pas à pas pour Ali |
+| `docs/catalog.json` | Catalogue publié (dans le dépôt, remplacé chaque jour ; absent de l'archive V07) |
+| `docs/state.json` | État de rotation publié (créé par le générateur) |
+| `tests/test_generate_catalog.py` | Tests `unittest`, transports simulés, simulation synthétique 5 000 |
+| `GUIDE_GITHUB_PAGES.md` | Guide de mise à jour pas à pas pour Ali |
 
-## Fonctionnement
+## Fonctionnement (chaque exécution)
 
-1. Le workflow lance le générateur avec le secret d'Actions
-   `YOUTUBE_API_KEY` (jamais dans un fichier, jamais affichée).
-2. Le générateur fait 21 recherches `search.list` (7 catégories ×
-   français/anglais/arabe, `safeSearch=strict`, `videoEmbeddable=true`,
-   `videoDuration=short`), déduplique, vérifie durée/intégrabilité/
-   `madeForKids` via `videos.list`, puis classe prudemment :
-   `auto` seulement si tout est confirmé, `review` au moindre doute
-   (invisible pour l'enfant sans validation parentale), exclues jamais
-   écrites. Métadonnées uniquement, aucun téléchargement.
-3. En cas de succès complet seulement, `docs/catalog.json` est écrit de
-   façon atomique, commité dans le dépôt, puis le dossier `docs/` est
-   déployé sur GitHub Pages par le workflow officiel.
-4. En cas d'échec (clé absente/invalide, quota, réseau, résultat vide),
-   le job échoue visiblement : aucun commit, aucun déploiement, le dernier
-   catalogue valide reste en ligne.
+1. Relit le catalogue précédent (fichier local commité + catalogue publié
+   sur Pages) et l'état de rotation (`docs/state.json` local + publié),
+   fusionne et dédoublonne strictement par `videoId`.
+2. Valide/actualise **tout** le catalogue conservé via `videos.list`
+   (lots de 50 ; 5 000 vidéos = 100 unités) : métadonnées rafraîchies,
+   supprimées/privées/non intégrables/bloquées/exclues retirées,
+   reclassification auto ↔ review prudente. Échec de cette validation =
+   rien n'est publié, job rouge, ancien catalogue en ligne.
+3. Découverte chaînes approuvées d'abord (playlist uploads,
+   `channels.list` + `playlistItems.list` paginé, 1 unité/page).
+4. Découverte recherche : 63 combinaisons (7 catégories × FR/EN/AR ×
+   2–4/5–7/8–12 ans), variantes de requêtes, priorité aux cases
+   déficitaires, rotation quotidienne déterministe, pagination
+   `pageToken` (`maxResults=50`, `safeSearch=strict`,
+   `videoEmbeddable=true`, `videoDuration=short`), arrêt si rendement
+   faible. Budget par défaut 90 `search.list`/jour (plafond officiel
+   100), jamais dépassé (compteur interne).
+5. Validation des nouveautés, classification prudente inchangée
+   (auto seulement si tout est confirmé, review au moindre doute,
+   exclues jamais écrites), fusion catégories/langues, élagage au
+   plafond 5 000 (auto/approuvées/équilibre/fraîcheur d'abord), garde
+   anti-régression, écriture atomique compacte, résumé chiffré dans
+   `GITHUB_STEP_SUMMARY`.
+6. Quota atteint pendant la découverte : publication de la fusion valide
+   avec avertissement, rotation reprise à l'exécution suivante.
 
-Schéma du catalogue : `schemaVersion`, `generatedAt`, `generated_at`
-(même valeur), `lastRefreshAt`, `stale`, `counts {total, auto, review}`,
-`videos[]` (videoId, titre, chaîne, catégorie, langue, tranches d'âge,
-durée, madeForKids, embeddable, miniature, date, classification, raison).
+Budgets configurables par variables d'environnement / inputs manuels :
+`SEARCH_BUDGET_PER_DAY` (90, plafond dur 100), `TARGET_CATALOG_SIZE`
+(5000), `UNIT_BUDGET_PER_DAY` (1000, quota officiel 10 000),
+`MAX_RESULTS_PER_PAGE`, `PAGES_PER_QUERY`, `MIN_NEW_UNIQUE_PER_PAGE`,
+`TRUSTED_PAGES_PER_CHANNEL`, `MAX_REGRESSION_RATIO`,
+`PREVIOUS_CATALOG_URL`, `PREVIOUS_STATE_URL`. Détail simple dans le guide.
+
+Schéma catalogue : champs historiques inchangés (`schemaVersion=1`,
+`generatedAt`, `generated_at`, `lastRefreshAt`, `stale`,
+`counts {total, auto, review}`, `videos[]` avec catégorie/langue
+primaires et tranches d'âge) + ajouts rétrocompatibles : `meta {…}`
+(progression, nouvelles/supprimées, doublons, recherches, unités
+estimées, distribution, partial/quota) et par vidéo `categories[]` /
+`languages[]` fusionnées. Format exact documenté dans le rapport V07.
 
 ## Tests
 
@@ -50,15 +75,16 @@ durée, madeForKids, embeddable, miniature, date, classification, raison).
 python3 -m unittest discover -s tests -v
 ```
 
-Aucun appel réel YouTube : le transport est simulé.
+Aucun appel réel YouTube ni Pages : transports simulés. Inclut une
+simulation synthétique 5 000 vidéos (temps, taille JSON, fusion, élagage).
 
 ## Limites honnêtes
 
-- Dépôt **public** requis pour GitHub Pages gratuit : le code et le
-  catalogue (métadonnées de vidéos publiques) sont visibles par tous.
-  La clé API, elle, reste dans les secrets GitHub et n'est jamais exposée.
-- Catalogue **quotidien**, pas en temps réel ; l'heure planifiée peut être
-  retardée par GitHub.
-- Le planning se désactive après 60 jours sans activité du dépôt public ;
-  le commit quotidien du catalogue évite cela tant que le workflow tourne.
+- Dépôt **public** requis pour GitHub Pages gratuit : code, catalogue et
+  listes de chaînes visibles par tous ; la clé reste dans les secrets.
+- Catalogue **quotidien**, pas temps réel ; heure planifiée retardable.
+- Le budget interne borne chaque exécution ; des relances manuelles
+  multiples le même jour partagent le même quota journalier YouTube.
+- Classification prudente et tranches d'âge heuristiques : pas une
+  garantie, le parent garde le dernier mot dans l'application.
 - GitHub Pages n'est pas prévu pour un usage commercial/SaaS.

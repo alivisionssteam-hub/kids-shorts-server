@@ -1,252 +1,232 @@
-# Kids Shorts V04 — Guide GitHub Actions + GitHub Pages (gratuit, sans carte)
+# Kids Shorts V07 — Guide de mise à jour du générateur massif (objectif 5 000 vidéos)
 
-Ce guide met en place, une seule fois, la génération quotidienne du catalogue
-Kids Shorts sur GitHub : chaque jour vers 05:17 (heure du Maroc), GitHub
-interroge YouTube avec ta clé, classe les vidéos prudemment et publie
-`catalog.json` sur GitHub Pages. L'application Android lira ce fichier en
-HTTPS. **Aucun serveur, aucun abonnement, aucune carte bancaire, aucune clé
-sur le téléphone.**
+Ce guide met à jour le générateur déjà en place dans ton dépôt
+**https://github.com/alivisionssteam-hub/kids-shorts-server** : le catalogue
+passe de 200 vidéos (graine actuelle en ligne) à un objectif progressif de
+**5 000 vidéos uniques**, avec de nouvelles vidéos chaque jour, conservation
+des anciennes valides, suppression des vidéos supprimées/indisponibles,
+répartition 7 catégories × 3 langues (FR/EN/AR) × 3 tranches d'âge
+(2–4, 5–7, 8–12).
 
-> ⚠️ Règle d'or : ta clé YouTube ne doit **jamais** être écrite dans un
-> fichier du dépôt, ni envoyée à Muse, ni montrée en capture d'écran.
-> Elle va uniquement dans les *Secrets* GitHub (étape 5), où personne ne
-> peut la relire, pas même toi.
+**Rien ne change côté argent ni côté secret :** gratuit, aucune carte
+bancaire, aucun nouveau secret, aucune clé sur le téléphone. Ton secret
+`YOUTUBE_API_KEY` déjà ajouté reste tel quel — **ne le modifie pas, ne le
+recopie nulle part.**
 
-À chaque étape : **ce que tu dois voir**, et **quoi envoyer à Muse si tu es
-bloqué** (jamais la clé).
+> ⚠️ Règle d'or inchangée : ta clé YouTube ne doit **jamais** être écrite
+> dans un fichier du dépôt, ni envoyée à Muse, ni montrée en capture.
+
+---
+
+## Étape 1 — Décompresser l'archive V07
+
+Décompresse `kids-shorts-github-v07.zip` sur ton ordinateur. Contenu :
+
+```
+.github/workflows/catalog.yml      ← à remplacer dans le dépôt
+scripts/generate_catalog.py        ← à remplacer
+config/trusted_channels.json       ← à remplacer (liste vide, format enrichi)
+config/blocked_channels.json       ← à remplacer (liste vide)
+docs/index.html                    ← à remplacer (page d'état)
+docs/.nojekyll                     ← déjà présent, inchangé
+tests/test_generate_catalog.py     ← à remplacer (tests, optionnel mais recommandé)
+README.md                          ← à remplacer
+GUIDE_GITHUB_PAGES.md              ← ce guide
+.gitignore                         ← déjà présent, inchangé
+```
+
+⚠️ **L'archive ne contient volontairement PAS `docs/catalog.json` ni
+`docs/state.json`** : ton catalogue actuel de 200 vidéos dans le dépôt est
+la graine du catalogue massif, il ne doit **pas** être écrasé. Le générateur
+le relira, le validera, le fusionnera avec les nouveautés, et créera
+`docs/state.json` (état de rotation) à la première exécution.
+
+**Tu dois voir :** les dossiers `.github`, `config`, `docs`, `scripts`,
+`tests` dans le dossier décompressé.
+**Si bloqué :** envoie à Muse la liste des fichiers que tu vois.
+
+## Étape 2 — Remplacer les fichiers dans ton dépôt GitHub
+
+Dans ton dépôt `alivisionssteam-hub/kids-shorts-server` (connecté à ton
+compte) :
+
+1. **Add file → Upload files**.
+2. Glisse le contenu décompressé (dossiers compris) : GitHub proposera de
+   remplacer les fichiers existants de même chemin — c'est voulu pour les
+   fichiers listés à l'étape 1.
+3. Vérifie dans la liste des fichiers à commiter qu'il n'y a **aucun**
+   `docs/catalog.json` (il ne doit pas être touché).
+4. **Commit changes** (message libre, par exemple « Kids Shorts V07 »).
+
+⚠️ Le dossier `.github` commence par un point : vérifie après l'envoi que
+`.github/workflows/catalog.yml` existe bien dans le dépôt et contient le mot
+« V07 » en commentaire en haut du fichier.
+
+**Tu dois voir :** le commit dans le dépôt, et `docs/catalog.json` toujours
+présent avec son contenu actuel (200 vidéos).
+**Si bloqué :** envoie à Muse une capture de la liste des fichiers ou le
+message d'erreur (jamais la clé).
+
+## Étape 3 — Ne rien changer aux réglages
+
+- **Secret** `YOUTUBE_API_KEY` : inchangé, ne pas y toucher.
+- **Settings → Pages → Source : GitHub Actions** : déjà réglé, inchangé.
+- Aucun nouveau compte, aucun paiement, aucune carte.
+
+## Étape 4 — Première exécution massive (lancement manuel)
+
+1. Onglet **Actions** du dépôt.
+2. À gauche, clique **Kids Shorts — catalogue quotidien**.
+3. Bouton **Run workflow**. Trois champs optionnels apparaissent
+   (budget de recherches, objectif, budget d'unités) : **laisse-les vides**
+   pour la première exécution — les valeurs par défaut sont 90 recherches,
+   objectif 5 000, 1 000 unités (voir explication simple plus bas).
+4. **Run workflow** (branche `main`), puis attends quelques minutes et
+   clique sur l'exécution pour suivre les étapes.
+
+**Tu dois voir :** une coche verte ✅, un nouveau commit « Kids Shorts :
+catalogue du … » par `github-actions[bot]`, et dans le dépôt un nouveau
+fichier `docs/state.json`.
+**Si croix rouge ❌ :** clique l'étape en échec et envoie à Muse le
+**message d'erreur** (il ne contient jamais la clé). Rien n'est cassé :
+l'ancien catalogue reste en ligne.
+
+## Étape 5 — Lire le résumé de l'exécution (uniques / recherches / quota)
+
+Sur la page de l'exécution terminée, GitHub affiche un **résumé**
+(« Summary ») écrit par le générateur. Tu y lis notamment :
+
+- **Vidéos uniques : X / 5000** et le pourcentage de l'objectif ;
+- **Auto** (visibles par l'enfant) et **À vérifier** (review, invisibles
+  sans ta validation dans l'espace parent) ;
+- **Précédent / nouvelles / supprimées retirées / élaguées** ;
+- **Doublons écartés** ;
+- **Recherches search.list : X / budget 90** (plafond officiel 100/jour)
+  et combinaisons couvertes sur 63 ;
+- **Unités estimées : X / budget 1000** (quota officiel 10 000/jour) ;
+- répartition par catégorie, langue et tranche d'âge ;
+- un avertissement explicite si le **quota YouTube a été atteint** pendant
+  la découverte : dans ce cas le catalogue publié reste valide (anciens
+  validés + nouveautés obtenues) et la suite reprendra le lendemain —
+  ce n'est pas une panne, ne relance pas en boucle le même jour.
+
+Envoie à Muse ce résumé (copie du texte ou capture) après la première
+exécution : c'est lui qui dira le rendement réel de la première journée.
+
+## Étape 6 — Vérifier le catalogue publié
+
+Ouvre :
+`https://alivisionssteam-hub.github.io/kids-shorts-server/catalog.json`
+
+Tu dois voir, en début de fichier : `"stale":false`, une date
+`generatedAt` du jour, `counts` avec un total supérieur aux 200 de départ
+(sauf quota atteint très tôt), et un bloc `meta` avec
+`"generatorVersion":"v07"`, la progression et les recherches utilisées.
+L'adresse `…/state.json` doit aussi répondre (état de rotation).
+
+**Si bloqué :** dis à Muse ce que le navigateur affiche (404, ancien
+catalogue, date ancienne…) et le résumé de l'étape 5.
+
+Ensuite, tout est automatique : exécution chaque jour vers 05:17 (heure du
+Maroc, retards possibles côté GitHub), validation complète du catalogue,
+nouvelles vidéos, remplacement des supprimées, publication Pages.
 
 ---
 
-## Étape 1 — Compte GitHub gratuit
+## Les variables de budget, simplement
 
-- Si tu as déjà un compte GitHub, connecte-toi et passe à l'étape 2.
-- Sinon : va sur `github.com`, clique **Sign up**, crée le compte avec ton
-  e-mail. Choisis le plan **Free**. **Si une carte bancaire est demandée,
-  arrête-toi** : le plan gratuit n'en demande pas, tu es sur un mauvais écran.
+Elles sont dans `.github/workflows/catalog.yml` (valeurs par défaut) et
+modifiables au lancement manuel. Le générateur ne dépasse **jamais** les
+plafonds officiels, même si tu tapes un nombre plus grand.
 
-**Tu dois voir :** ton tableau de bord GitHub, sans demande de paiement.
-**Si bloqué :** envoie à Muse le texte de l'écran (sans mot de passe).
+| Variable | Défaut | Plafond | En clair |
+|---|---:|---:|---|
+| `SEARCH_BUDGET_PER_DAY` | 90 | 100 | Nombre de recherches YouTube par jour (chaque page compte pour 1). 90 laisse une marge de 10 sous le quota gratuit officiel de 100/jour. |
+| `TARGET_CATALOG_SIZE` | 5000 | 5000 | Objectif/plafond de vidéos uniques. Au-delà, les moins prioritaires (review anciennes, cases sur-représentées) sont élaguées. |
+| `UNIT_BUDGET_PER_DAY` | 1000 | 10000 | Budget pour vérifier les vidéos (durée, intégrabilité, madeForKids…) et lire les chaînes approuvées. Valider 5 000 vidéos coûte 100 unités : 1 000 est très confortable et très inférieur au quota. |
+| `MAX_RESULTS_PER_PAGE` | 50 | 50 | Vidéos par page de recherche (maximum YouTube). |
+| `PAGES_PER_QUERY` | 3 | 10 | Pages maximum par combinaison catégorie/langue/âge, dans la limite du budget de recherches. |
+| `MIN_NEW_UNIQUE_PER_PAGE` | 5 | — | Si une page rapporte moins de 5 nouvelles vidéos uniques, on arrête de paginer cette requête (rendement faible). |
+| `TRUSTED_PAGES_PER_CHANNEL` | 2 | 20 | Pages de vidéos récentes lues par chaîne approuvée (50 vidéos/page). |
+| `MAX_REGRESSION_RATIO` | 0.20 | 1 | Garde anti-régression : refuse de publier si le catalogue chute de plus de 20 % sans suppressions validées qui l'expliquent. |
+| `PREVIOUS_CATALOG_URL` / `PREVIOUS_STATE_URL` | tes URL Pages | — | Où relire le catalogue/état publiés la veille. Ne pas changer sauf si le dépôt change d'adresse. |
 
-## Étape 2 — Ton dépôt existant : public obligatoire en gratuit
+## Chaînes approuvées par les parents (côté générateur)
 
-On utilise ton dépôt existant :
-**https://github.com/alivisionssteam-hub/kids-shorts-server**
+Le fichier `config/trusted_channels.json` est livré **vide** : aucune
+chaîne n'est présentée comme approuvée. Si tu veux qu'une chaîne que tu
+as vérifiée toi-même soit prioritaire, ajoute une entrée :
 
-L'application Android V04 contient déjà l'adresse du catalogue qui en
-résultera : `https://alivisionssteam-hub.github.io/kids-shorts-server/catalog.json`.
-C'est donc **ce dépôt-ci** qu'il faut configurer, sans le renommer.
-
-GitHub Pages est gratuit **uniquement pour les dépôts publics**. Le code et
-le catalogue (métadonnées de vidéos publiques : titres, chaînes, miniatures)
-seront donc visibles par tout le monde. La clé API, elle, reste secrète dans
-les Secrets GitHub.
-
-⚠️ **Vérifications faites le 26 décembre 2026 :** sans connexion, l'adresse
-du dépôt affiche publiquement « 404 — Page not found » — y compris après
-qu'Ali a dit l'avoir rendu public. Le dépôt n'est donc **toujours pas public
-à cette adresse exacte**, ou l'adresse diffère (pseudo ou nom de dépôt).
-Tant que ce point n'est pas réglé, GitHub Pages ne publiera rien à
-l'adresse intégrée à l'application V04. Commence donc par ceci, connecté à
-ton compte GitHub :
-
-0. **Copie l'URL depuis la barre d'adresse** de ton navigateur, sur la page
-   du dépôt, et envoie-la à Muse — ou envoie une capture montrant le
-   propriétaire, le nom du dépôt et le badge **Public**. C'est le moyen le
-   plus sûr de repérer une différence d'orthographe.
-
-1. **Vérifie l'orthographe exacte** : compte `alivisionssteam-hub`, dépôt
-   `kids-shorts-server` (avec les tirets, tout en minuscules). Si ton dépôt
-   porte un autre nom, dis-le à Muse avant de continuer : l'adresse
-   intégrée à la V04 suppose exactement ce nom.
-2. **Si le dépôt n'existe pas encore** : crée-le avec **New repository**,
-   nom exactement `kids-shorts-server`, visibilité **Public**, sans README
-   initial (pour déposer l'archive sans conflit à l'étape 3).
-3. **Si le dépôt existe et est privé** (badge **Private**) : il faudra le
-   passer en public pour que Pages gratuit fonctionne et que l'adresse
-   intégrée à la V04 réponde : **Settings → General → Danger Zone →
-   Change visibility → Public**. ⚠️ **Avant de le faire**, vérifie qu'aucun
-   secret (clé YouTube, jeton, mot de passe, fichier `.env`…) n'a **jamais**
-   été commité dans son historique, même supprimé ensuite : tout
-   l'historique devient visible par tous.
-   - Si un secret a pu y passer un jour : **ne passe pas ce dépôt en
-     public**. Préviens Muse : il faudra un autre dépôt public dédié et
-     reconstruire l'APK avec sa nouvelle adresse.
-   - En cas de doute, demande à Muse avant de changer la visibilité.
-4. **Si le dépôt est déjà public** (badge **Public**) → parfait, passe à
-   l'étape 3.
-
-**Tu dois voir :** la page du dépôt `alivisionssteam-hub/kids-shorts-server`
-avec le badge **Public**, accessible même sans être connecté.
-**Si bloqué :** dis à Muse ce que tu vois dans ton compte (nom exact du
-dépôt, badge Public ou Private, ou dépôt introuvable), et si tu as un doute
-sur d'anciens secrets dans l'historique.
-
-## Étape 3 — Déposer le contenu de l'archive à la racine du dépôt
-
-Décompresse `kids-shorts-github.zip` sur ton ordinateur. Son contenu va **à
-la racine du dépôt**, sans écraser tes fichiers existants :
-
-```
-.github/workflows/catalog.yml
-scripts/generate_catalog.py
-config/trusted_channels.json
-config/blocked_channels.json
-docs/catalog.json
-docs/index.html
-docs/.nojekyll
-tests/test_generate_catalog.py
-README.md
-GUIDE_GITHUB_PAGES.md
-.gitignore
+```json
+{"channelId": "UCxxxxxxxxxxxxxxxxxxxxxx", "name": "Nom exact de la chaîne",
+ "category": "musique", "language": "fr", "ageBrackets": ["2-4", "5-7"]}
 ```
 
-- **Dépôt neuf et vide :** sur la page du dépôt, lien **uploading an existing
-  file** (ou Add file → Upload files), glisse tout le contenu décompressé
-  (dossiers compris), puis **Commit changes**. Vérifie ensuite que les
-  dossiers `.github`, `docs`, `scripts`, `config` apparaissent bien.
-  ⚠️ Le dossier `.github` commence par un point : assure-toi qu'il a bien été
-  envoyé (il doit apparaître dans la liste des fichiers du dépôt).
-- **Dépôt existant avec déjà des fichiers — ne rien écraser :**
-  - `.github/workflows/` existe déjà → ajoute simplement `catalog.yml` à côté
-    des autres workflows. Si un `catalog.yml` existe déjà, **arrête-toi et
-    demande à Muse** avant de le remplacer.
-  - `docs/` existe déjà → les fichiers `catalog.json`, `index.html`,
-    `.nojekyll` s'y ajoutent. Si un `docs/index.html` existe déjà, renomme
-    celui de l'archive en `kids-shorts.html` avant l'envoi et préviens Muse
-    (le catalogue reste `docs/catalog.json`, c'est lui qui compte).
-  - `README.md` ou `.gitignore` existent déjà → garde les tiens, n'envoie pas
-    ceux de l'archive (ou fusionne les lignes du `.gitignore`).
-  - `scripts/generate_catalog.py`, `config/*.json` existent déjà → arrête-toi
-    et demande à Muse.
+- `channelId` : l'identifiant `UC…` de la chaîne (visible dans l'URL de sa
+  page YouTube quand elle n'utilise pas de pseudo, ou via « Partager »).
+  Requis pour lire ses vidéos récentes (playlist uploads) en priorité.
+- `category` / `language` / `ageBrackets` : optionnels mais recommandés,
+  ils classent les vidéos découvertes.
+- Même approuvée, une vidéo doit passer tous les autres critères prudents
+  (intégrable, durée, aucun signal douteux) pour être « auto ».
 
-**Tu dois voir :** à la racine du dépôt, les dossiers `.github`, `config`,
-`docs`, `scripts` et ce guide.
-**Si bloqué :** envoie à Muse une capture ou la liste des fichiers visibles
-à la racine du dépôt.
+⚠️ **Deux listes différentes, à ne pas confondre :** cette liste-ci vit
+dans le dépôt GitHub (publique, comme le code). Les chaînes de confiance
+que tu choisis **dans l'application sur ton téléphone** restent locales au
+téléphone, sont prioritaires dans l'app, et **ne remontent jamais vers
+GitHub**. N'écris dans le dépôt que des chaînes que tu acceptes de rendre
+publiques.
 
-## Étape 4 — Clé Google Cloud YouTube Data API v3 restreinte
+De même, `config/blocked_channels.json` (livré vide) exclut définitivement
+des chaînes du catalogue, y compris lors de la validation quotidienne.
 
-Si tu as déjà créé une clé pour Kids Shorts, tu peux la réutiliser. Sinon :
+## À quelle vitesse le catalogue va-t-il grandir ? (estimation, pas promesse)
 
-1. Va sur `console.cloud.google.com`, connecte-toi avec ton compte Google.
-   Aucune carte bancaire n'est requise pour YouTube Data API v3.
-2. Crée un projet (nom par exemple `kids-shorts`) ou sélectionne un projet
-   existant.
-3. Menu **APIs et services → Bibliothèque**, cherche **YouTube Data API v3**,
-   clique **Activer**.
-4. Menu **APIs et services → Identifiants → Créer des identifiants → Clé API**.
-5. Clique sur la clé créée pour la **restreindre** :
-   - **Restrictions d'API :** « Restreindre la clé » → coche uniquement
-     **YouTube Data API v3**.
-   - **Restrictions d'application :** laisse « Aucune » (les serveurs GitHub
-     n'ont pas d'adresse IP fixe ; la restriction d'API ci-dessus est la
-     protection importante).
-6. Copie la clé. Elle ne servira qu'à l'étape 5, puis tu pourras fermer
-   l'onglet. Ne la colle nulle part ailleurs.
+Chiffres réels de départ : **200 vidéos uniques en ligne** (115 auto,
+85 à vérifier, vérifié le 2026-12-26). Première exécution massive :
+**90 recherches** (budget par défaut) × 50 résultats = jusqu'à
+**4 500 candidates brutes**, avant dédoublonnage, exclusions prudentes et
+vidéos déjà connues.
 
-Quota gratuit : 100 recherches `search.list` par jour ; le catalogue en
-utilise 21 par jour. Largement suffisant, aucun coût.
+Le rendement réel (combien de nouvelles uniques valides par jour) est
+**inconnu avant la première exécution** : il dépend des doublons entre
+requêtes et de la proportion de vidéos classées auto/review/exclues.
+À titre d'**estimation étiquetée comme telle** : si chaque journée ajoute
+entre 300 et 1 500 nouvelles uniques nettes au début (rendement qui
+baissera en approchant du plafond, quand les requêtes retomberont sur des
+vidéos déjà connues), l'objectif de 5 000 serait atteint en **quelques
+jours à quelques semaines**. Aucune date n'est promise : le résumé
+quotidien (étape 5) donnera les chiffres réels, et la rotation des
+requêtes (variantes, ordres, fenêtres de dates, priorité aux cases
+déficitaires) est là pour continuer à trouver du nouveau sans baisser la
+qualité — les incertaines restent en « À vérifier », jamais promues pour
+faire du volume.
 
-**Tu dois voir :** une clé API restreinte à YouTube Data API v3.
-**Si bloqué :** envoie à Muse le message d'erreur exact (jamais la clé).
-
-## Étape 5 — Mettre la clé dans les Secrets GitHub
-
-1. Dans ton dépôt GitHub : **Settings → Secrets and variables → Actions**.
-2. Bouton **New repository secret**.
-3. **Name :** `YOUTUBE_API_KEY` (exactement, en majuscules).
-4. **Secret :** colle la clé de l'étape 4.
-5. **Add secret**.
-
-**Tu dois voir :** `YOUTUBE_API_KEY` dans la liste des secrets (la valeur
-n'est plus jamais affichée, c'est normal).
-**Si bloqué :** envoie à Muse le nom des menus que tu vois (jamais la clé).
-
-## Étape 6 — Activer GitHub Pages avec la source « GitHub Actions »
-
-1. Dans le dépôt : **Settings → Pages**.
-2. Section **Build and deployment → Source** : choisis **GitHub Actions**.
-
-C'est tout : pas de branche à choisir. La publication se fera par le workflow
-officiel Pages à chaque génération réussie. (Un simple commit ne suffirait
-pas : les commits poussés par le robot GitHub ne déclenchent pas de build
-Pages — c'est pour cela que le workflow déploie explicitement, en plus de
-commiter le catalogue pour l'historique.)
-
-**Tu dois voir :** Source = **GitHub Actions**.
-**Si bloqué :** si « GitHub Actions » n'apparaît pas dans la liste, envoie à
-Muse ce que la liste propose et si le dépôt est public.
-
-## Étape 7 — Première publication (lancement manuel)
-
-1. Onglet **Actions** du dépôt. Si GitHub demande d'activer les workflows
-   (« I understand my workflows, go ahead and enable them »), clique le bouton.
-2. Dans la liste à gauche, clique **Kids Shorts — catalogue quotidien**.
-3. Bouton **Run workflow** → branche par défaut (en général `main`) →
-   **Run workflow**.
-4. Attends 1 à 3 minutes, puis clique sur l'exécution pour suivre les étapes :
-   génération → commit du catalogue → déploiement Pages.
-
-**Tu dois voir :** une coche verte ✅ sur l'exécution, et dans le dépôt un
-nouveau commit « Kids Shorts : catalogue du … » par `github-actions[bot]`.
-**Si bloqué (croix rouge ❌) :** clique l'étape en échec et envoie à Muse le
-**message d'erreur** affiché (il ne contient jamais la clé). Causes fréquentes :
-secret absent ou mal nommé (étape 5), API non activée ou clé trop restreinte
-(étape 4), Pages pas encore configuré (étape 6). Corrige, puis relance
-**Run workflow** : rien n'est cassé, l'ancien catalogue reste en ligne.
-
-## Étape 8 — Vérifier l'URL Pages et le catalogue
-
-1. **Settings → Pages** doit afficher l'adresse du site :
-   `https://alivisionssteam-hub.github.io/kids-shorts-server/`
-2. Ouvre cette adresse : tu dois voir la page d'état « Kids Shorts —
-   catalogue ».
-3. Ouvre l'adresse du catalogue, celle déjà intégrée à l'application V04 :
-   `https://alivisionssteam-hub.github.io/kids-shorts-server/catalog.json`
-   Tu dois voir le catalogue JSON, avec `"stale": false`, une date
-   `generatedAt` du jour et des compteurs `counts` supérieurs à 0.
-
-**Tu dois voir :** la page d'état, puis le JSON du catalogue à jour.
-**Si bloqué :** envoie à Muse l'adresse exacte affichée par Settings → Pages
-et ce que le navigateur montre (404, page vide, ancien catalogue…).
-
-## Étape 9 — Installer la V04 et tester
-
-L'APK **V04** contient déjà l'adresse
-`https://alivisionssteam-hub.github.io/kids-shorts-server/catalog.json` :
-rien à saisir sur le téléphone.
-
-1. Installe la V04 sur ton Redmi (par-dessus la précédente, tes réglages et
-   le code PIN parent sont conservés).
-2. Ouvre l'application : le catalogue doit se charger tout seul. Teste les
-   catégories, la lecture verticale et l'espace parent.
-3. Dis à Muse ce que tu vois. Si le catalogue ne charge pas alors que
-   l'étape 8 fonctionne dans le navigateur, envoie une capture du message
-   affiché dans l'application (jamais la clé).
-
-À partir de là, tout est automatique : génération chaque jour vers 05:17
-(heure du Maroc, avec retards possibles côté GitHub), commit du catalogue et
-déploiement Pages. Tu n'as plus rien à faire, sauf relancer **Run workflow**
-à la main si tu veux un catalogue frais immédiatement.
-
----
+Une fois à 5 000, le catalogue se maintient : chaque jour, validation
+complète (100 unités), retrait des supprimées/indisponibles, nouvelles
+vidéos en remplacement, élagage au plafond.
 
 ## Limites honnêtes
 
-- **Public :** code et catalogue (métadonnées de vidéos publiques) visibles
-  par tous. La clé API reste dans les Secrets GitHub, jamais exposée.
-- **Quotidien, pas temps réel :** le catalogue se régénère une fois par jour ;
-  GitHub peut retarder l'heure planifiée.
-- **60 jours sans activité :** GitHub désactive les plannings des dépôts
-  publics inactifs. Le commit quotidien du catalogue compte comme activité
-  et évite cela tant que le workflow tourne ; si le workflow échoue plusieurs
-  semaines de suite, vérifie l'onglet Actions.
-- **Échec = ancien catalogue conservé :** clé invalide, quota dépassé ou
-  panne réseau → le job échoue visiblement, rien n'est écrasé ni déployé.
-- **Pages gratuit :** site ≤ 1 Go, bande passante souple de 100 Go/mois —
-  très au-dessus des besoins d'un petit fichier JSON. GitHub Pages n'est pas
-  prévu pour un usage commercial/SaaS.
-- **Classification prudente, pas une garantie :** `auto` exige
-  `madeForKids=true` (ou chaîne de confiance) et aucun signal douteux ;
-  le reste part en `review`, invisible pour l'enfant sans ta validation dans
-  l'espace parent. Tu gardes toujours le dernier mot (blocage vidéo/chaîne).
+- **Public :** code, catalogue (métadonnées de vidéos publiques) et listes
+  de chaînes du dépôt sont visibles par tous. La clé reste secrète.
+- **Quotidien, pas temps réel ;** GitHub peut retarder l'heure planifiée.
+  Le quota YouTube se réinitialise à minuit, heure du Pacifique : un
+  lancement manuel le même jour après le cron consomme le même quota
+  journalier (le budget interne protège chaque exécution, pas la somme
+  des exécutions du jour — évite les relances multiples le même jour).
+- **Échec de validation = ancien catalogue conservé** et job rouge visible.
+  Si les échecs duraient des semaines, les métadonnées vieilliraient :
+  signale-le à Muse (les règles YouTube demandent un rafraîchissement
+  régulier, assuré ici chaque jour où l'exécution réussit).
+- **Classification prudente, pas une garantie :** « auto » exige
+  `madeForKids=true` (ou chaîne approuvée) et aucun signal douteux ; le
+  reste est « À vérifier ». Les tranches d'âge sont une heuristique
+  prudente, pas une certification. Tu gardes le dernier mot dans l'app
+  (validation, blocage vidéo/chaîne, PIN, minuteurs).
+- **Taille :** à 5 000 vidéos, `catalog.json` compact fait environ
+  2,3 Mo (mesuré en simulation synthétique) — le téléphone le téléchargera
+  à chaque synchronisation du catalogue.
+- **60 jours sans activité :** le commit quotidien compte comme activité
+  et évite la désactivation du planning tant que le workflow tourne.
+- GitHub Pages n'est pas prévu pour un usage commercial/SaaS.
